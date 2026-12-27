@@ -4,13 +4,371 @@
 @media(max-width:700px){header{height:67px}.logo{font-size:15px}.ver{font-size:10px}.intro{grid-template-columns:1fr;gap:23px;padding:28px 0 20px}.intro h1{font-size:30px}.intro>div:first-child{padding:0}.intro p{font-size:15px}.media{gap:18px}.media .tag{font-size:11px}.media a{font-size:12px}.media .muted{font-size:12px}.media video{width:119px}.versions,.steps{display:grid;grid-template-columns:1fr;gap:15px}.steps article,.console,.note,details,.edition{padding:22px 20px}.download a{font-size:13px}.mark{width:30px;height:30px;padding:6px}.tag{font-size:12px}pre{font-size:13px;padding:11px}footer{margin-top:22px}}
 #contact{display:grid;grid-template-columns:1.2fr 1.4fr;align-items:center;gap:32px;padding:30px 34px;border:1px solid var(--line);border-radius:17px;background:white;margin:22px auto;scroll-margin-top:24px}#contact h2{font-size:26px;letter-spacing:-.03em;margin-top:10px}#contact p{font-size:15px}#contact .tag{display:inline-block;background:var(--soft);padding:6px 10px;border-radius:6px;margin:0}#contact .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:center}#contact figure{margin:0;min-width:0}#contact figure a{display:block;padding:10px;border:1px solid #dce4e0;border-radius:14px;background:white}#contact figure a:hover{border-color:var(--accent)}#contact figure img{display:block;width:100%;height:clamp(185px,23vw,265px);object-fit:contain}#contact figcaption{font-weight:700;font-size:15px;margin-top:12px;line-height:1.65}#contact figcaption span{display:block;font-size:13px;color:var(--muted);font-weight:400}#contact blockquote{background:#f3f6fb;border-left:3px solid var(--accent);margin:14px 0;padding:13px 15px;line-height:1.85;font-size:15px;border-radius:0 8px 8px 0}#contact .safety{font-size:13px;margin-bottom:0}#contact .hint{display:block;grid-column:1/-1;font-size:13px;color:var(--muted);line-height:1.7}.contactLink{display:inline-block;padding:14px 5px 8px 0;margin-right:14px}.pro a.btn{margin-right:18px}
 @media(max-width:890px){#contact{grid-template-columns:1fr;gap:20px;padding:24px}#contact figure img{height:clamp(150px,50vw,305px)}#contact .cards{width:min(540px,100%);justify-self:center}}@media(max-width:540px){#contact{padding:18px}#contact .cards{grid-template-columns:1fr;gap:20px}#contact figure img{height:300px}#contact h2{font-size:22px}#contact .hint{font-size:14px}#contact figure a{max-width:270px;margin:auto}#contact figcaption span{font-size:14px}.contactLink{padding-bottom:0}}
-</style></head><body class="pro"><main><header><div class="logo"><span class="mark"><i></i><i></i><i></i></span>跨境 AI 总控</div><span class="ver">WINDOWS　 /　 V1.0.1</span></header><section class="intro"><div><div class="tag">PRO　/　独立工作区</div><h1>接入你的店铺</h1><p>这套工具和渠道信息仅作个人非商业化分享，工具免费使用。先试跑一件模拟商品，再按需连接自己的店铺。</p><a class="btn" href="示例/全流程审阅.html">打开示例审阅页　↗</a><a class="contactLink" href="#contact">问题反馈与定制 ↓</a></div><div class="media"><video controls playsinline muted preload="metadata" poster="示例/final_poster.jpg" src="示例/final_hook_video.mp4"></video><div><p class="tag">演示商品　 /　01</p><h2>磁吸补光灯</h2><p>暖白光 · 单只装</p><p class="muted">15 秒　·　720 × 1280<br>本地合成，无线上订单</p><a href="示例/全流程审阅.html">逐步查看选图和排期 →</a></div></div></section><section class="steps"><article><b>01　无需安装</b><h2>先看样片</h2><p>播放上方的竖屏样片，或打开审阅页。查看同一商品下不同 SKU 的图片筛选、分镜和模拟排期。</p></article><article><b>02　亲自运行</b><h2>重新跑一次</h2><p>在解压目录双击「02-环境检查.cmd」。准备 Python 3.10+ 和 Pillow，再双击「01-体验模拟店铺.cmd」。MP4 需要 FFmpeg。</p></article><article><b>03　商业接入</b><h2>初始化工作区</h2><p>双击「03-初始化商业工作区.cmd」。检查本机设置，按需用 04 至 06 号文件启动服务。真实业务另需授权。</p></article></section><section class="console"><p class="tag">本地安装　 /　Codex 与 Claude Code</p><h2>双击「安装Skill.cmd」</h2><p>输入 1 安装到 Codex，输入 2 安装到 Claude Code。不会覆盖已有版本。也可以在本目录打开 PowerShell，用 GitHub CLI 安装。Claude Code 用户把 codex 改为 claude-code。</p><pre>gh skill install --from-local . crossborder-ai-pro --agent codex --scope user</pre><p>也可把 skills 目录中的 <strong>crossborder-ai-pro</strong> 文件夹复制到 <code>%USERPROFILE%\.agents\skills</code>，已有同名版本先备份。打开新对话试试这句话</p><pre>请用 $crossborder-ai-pro 检查本机依赖和工作区，先不要连接店铺或发布。</pre></section><section class="note"><h2>正式操作前先核对</h2><p>工作区　<code>%LOCALAPPDATA%\CrossborderAI\Pro\workspace</code></p><p>配置自己的账号和模型。上架促销、飞书同步、付费出片及平台发布初始关闭。仅按本次授权开启。广告与达人建联未接入。</p></section><section class="console" id="model-links"><p class="tag">可选服务　/　作者邀请链接</p><h2>看海与文本模型 API</h2><p><strong>已有自己的渠道，可以直接用自己的，无需通过邀请链接注册。</strong></p>
+
+#kit{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px;scroll-margin-top:14px}
+#kit article{padding:25px 29px;border-radius:17px;border:1px solid var(--line);min-width:0;background:white;display:flex;flex-direction:column}
+#kit article>p{font-size:15px;margin:4px 0 12px}
+#kit .example{margin:auto 0 17px;border-left:3px solid #ce9142;background:#fff6e4;border-radius:0 9px 9px 0;padding:14px 17px}
+#kit .example.blue{background:#eef4fc;border-color:#628bb7}
+#kit .example p{font-size:14px;line-height:1.7;margin:3px 0 0;color:#344d59}
+#kit strong{font-size:15px}
+#kit .links{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+#file-list{scroll-margin-top:15px}
+#file-list input{width:100%;padding:11px 14px;border:1px solid #77949b;border-radius:8px;color:var(--ink);font:inherit}
+#file-list input:focus-visible{outline:3px solid #da8c00;outline-offset:2px}
+#file-list p{font-size:14px}
+#file-list ul{list-style:none;padding:0;margin:0;max-height:430px;overflow:auto}
+#file-list li{display:grid;grid-template-columns:44% 1fr;gap:0 22px;border-top:1px solid var(--line);padding:11px 8px 11px 1px;overflow-wrap:anywhere;line-height:1.6;font-size:14px}
+#file-list li[hidden]{display:none}
+#file-list small{display:block;font-size:12px;color:var(--muted)}
+#file-list .path{font-weight:650}
+#file-list .path small{font-weight:400}
+#file-list li span:last-child{align-self:center}
+@media(max-width:740px){#kit,#file-list li{grid-template-columns:minmax(0,1fr)}#file-list li span:last-child{margin-top:6px}#kit article,#file-list{padding:20px}#file-list ul{max-height:60vh}}
+
+#contact{grid-template-columns:minmax(240px,0.85fr) minmax(0,1.55fr);gap:26px}
+#contact .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#contact figure img{height:clamp(220px,22vw,285px)}
+#contact .quicklinks{display:flex;gap:9px 14px;align-items:center;flex-wrap:wrap;margin:12px 0 20px}
+#contact .quicklinks a{overflow-wrap:anywhere}
+#contact .quicklinks a:first-child{background:#086445;color:white;padding:9px 14px;border-radius:8px;text-decoration:none}
+#contact .quicklinks a:first-child:hover{background:#065037}
+#contact .quicklinks a:last-child{font-size:14px}
+#contact .cards figcaption{font-size:14px}
+@media(max-width:1030px){#contact{grid-template-columns:1fr}#contact .cards{width:100%}#contact figure img{height:clamp(225px,33vw,300px)}}
+@media(max-width:650px){#contact .cards{grid-template-columns:1fr}#contact figure a{max-width:265px;margin:auto}#contact figure img{height:300px}#contact .hint{font-size:14px}}
+/* rendered guides */
+.article-guide{line-height:1.78;font-size:15px;overflow-wrap:anywhere;padding-top:13px;min-width:0}
+.article-guide :is(p,li,td,th){font-size:15px}
+.article-guide h2{margin:24px 0 9px;font-size:19px}
+.article-guide li{padding-left:4px;margin-bottom:6px}
+.article-guide :is(ol,ul){padding-left:1.5em}
+.article-guide pre,.article-guide blockquote{padding:14px 17px;background:var(--soft);border-radius:8px;line-height:1.6;margin:14px 0;font-size:14px}
+.article-guide :not(pre)>code{color:#264b93;background:#edf2fc;font-size:14px;padding:.06em .2em}
+.article-guide table{width:100%;display:block;overflow-x:auto;overscroll-behavior-inline:contain;border-collapse:collapse}
+.article-guide :is(th,td){text-align:left;border:1px solid var(--line);padding:10px 13px;vertical-align:top}
+.article-guide th{color:var(--ink);background:#eaf1f5}.article-guide :is(td,th):first-child{min-width:98px;font-weight:600}
+@media(max-width:600px){.article-guide :is(th,td){font-size:14px;padding:8px;min-width:135px}.article-guide th:last-child,.article-guide td:last-child{min-width:200px}.article-guide :is(li,p){font-size:14px}}
+</style></head><body class="pro"><main><header><div class="logo"><span class="mark"><i></i><i></i><i></i></span>跨境 AI 总控</div><span class="ver">WINDOWS　 /　 V1.1.0</span></header><section class="intro"><div><div class="tag">PRO　/　独立工作区</div><h1>跨境店铺运营工具箱</h1><p>从选品、采购到视频排期。可以先看模拟店铺，或用飞书模板核算一件商品的利润。工具免费使用，个人非商业化分享。</p><a class="btn" href="示例/全流程审阅.html">打开示例审阅页　↗</a><a class="contactLink" href="#kit">飞书与查单 ↓</a><a class="contactLink" href="#contact">问题反馈与定制 ↓</a></div><div class="media"><video controls playsinline muted preload="metadata" poster="示例/final_poster.jpg" src="示例/final_hook_video.mp4"></video><div><p class="tag">演示商品　 /　01</p><h2>磁吸补光灯</h2><p>暖白光 · 单只装</p><p class="muted">15 秒　·　720 × 1280<br>本地合成，无线上订单</p><a href="示例/全流程审阅.html">逐步查看选图和排期 →</a></div></div></section><section class="steps"><article><b>样片　/　无需登录</b><h2>先看样片</h2><p>播放上方的竖屏样片，或打开审阅页。查看同一商品下不同 SKU 的图片筛选、分镜和模拟排期。</p></article><article><b>01 · 02　/　本地演练</b><h2>重新跑一次</h2><p>在解压目录双击「02-环境检查.cmd」。准备 Python 3.10+ 和 Pillow，再双击「01-体验模拟店铺.cmd」。MP4 需要 FFmpeg。</p></article><article><b>03 — 06　/　工作区</b><h2>初始化工作区</h2><p>双击「03-初始化商业工作区.cmd」。检查本机设置，按需启用 04 选品看板、05 妙手设置、06 视频工作台。</p></article></section><section id="kit" aria-label="飞书与订单">
+<article><b>07　/　飞书建表与同步</b><h2>核算一件商品能赚多少</h2>
+<p>用自己的账号导入表格。美国每个规格一行，欧盟按法国、德国、意大利和西班牙分行。双击 07 可建表、检查或预览新商品。</p>
+<div class="example"><strong>德国站 · 方形抱枕　/　虚构示例</strong>
+<p>€20 × 7.80 − 履约费 ¥48 − 其他费用 ¥10 − 采购成本 ¥33</p><p><strong>单件利润 ¥65　·　利润率 41.7%</strong></p>
+<p>示例在欧盟第 2 行，真实商品从第 3 行填起。</p></div>
+<div class="links"><a href="skills/crossborder-ai-pro/assets/templates/跨境运营飞书模板.xlsx" download>保存飞书模板 ↓</a><a href="#sheet-guide">查看填表步骤</a></div></article>
+<article><b>08　/　1688 订单状态查询</b><h2>查采购单发货进度</h2>
+<p>先在 Chrome 登录自己的买家账号。双击 08，输入本人订单号。只查当前状态和页面发货时间，不会操作交易。</p>
+<div class="example blue"><strong>无需登录也能试用</strong><p>双击 08 后输入 D，查看三条虚构结果。</p>
+<p><strong>待发货　·　部分发货　·　未核实</strong></p><p>真实查询可导出五列记录，粘贴到「1688采购跟踪」。</p></div>
+<div class="links"><a href="#order-guide">查看查单与导出步骤</a></div></article>
+</section><details id="sheet-guide"><summary>07　填表、建表和同步指南</summary><div class="article-guide"><p>用自己的账号导入<a href="skills/crossborder-ai-pro/assets/templates/%E8%B7%A8%E5%A2%83%E8%BF%90%E8%90%A5%E9%A3%9E%E4%B9%A6%E6%A8%A1%E6%9D%BF.xlsx">跨境运营飞书模板.xlsx</a>。每份副本有独立的链接和工作表编号。下载包不绑定作者的飞书账号。</p>
+<h2>只想手动用表</h2>
+<ol>
+<li>解压 Windows 包，打开 <code>skills/crossborder-ai-pro/assets/templates</code>，或双击 <code>07-飞书建表与同步.cmd</code> 后选 <strong>1</strong>。直接拿到 XLSX 的用户无需安装其他程序。</li>
+<li>在自己的飞书云空间导入这个 Excel 文件，选择转成可编辑的<strong>电子表格</strong>。也可以在本机另存为副本后填写，保留包内原件。</li>
+<li>打开「欧盟直邮利润表」，第 2 行浅黄色的<strong>德国方形抱枕</strong>是虚构示例。实收 20 欧元，按 7.80 折合 156 元，减去履约费 48 元、其他费用 10 元、采购成本 33 元，单件利润 65 元，利润率约 41.7%。若导入后数字不同，先检查公式和单元格格式。</li>
+<li>真实商品从欧盟第 3 行、美国第 2 行开始。每个美国 SKU 填一行，欧盟同一规格按法国、德国、意大利、西班牙分别填写。汇总真实利润时排除黄色示例，保留表名、表头、示例位置和 K 到 O 列公式。</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>工作表</th>
+<th>可用范围</th>
+<th>怎么填</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>美国直邮利润表</td>
+<td>第 2 至 101 行</td>
+<td>实收填美元，汇率为每美元可换的人民币金额。</td>
+</tr>
+<tr>
+<td>欧盟直邮利润表</td>
+<td>第 3 至 402 行</td>
+<td>实收填欧元，汇率为每欧元可换的人民币金额。四国的价格、履约成本分开填。</td>
+</tr>
+<tr>
+<td>1688采购跟踪</td>
+<td>第 2 至 201 行</td>
+<td>从 <a href="#order-guide">08 订单查询</a> 的结果复制前五列，F 和 G 列保留给规格编号和备注。</td>
+</tr>
+<tr>
+<td>使用说明</td>
+<td>填写参考</td>
+<td>查看字段单位、示例、计算规则及反馈入口。</td>
+</tr>
+</tbody></table>
+<p>在 A 至 D 列填写名称、可选图片、SKU 编号和市场。E 列先保留「采购价未核对」。F 至 J 列依次填单件实收、汇率、履约费、其他费用和采购成本。费用都用人民币，核实为零时填 0，未知时留空。实收中已经扣除的费用只计一次。核对 J 列后将 E 改成「已核对」。</p>
+<p>K 至 N 列自动算出折算收入、总成本、单件利润及利润率。O 列提示缺项。收入为零时利润率显示 n.a.。这里的利润只计表中列明的项目，平台扣费、运费和税费请按实际经营口径填入。</p>
+<h2>用 07 自动导入或追加</h2>
+<p>自动操作需要 Python 3.10+、已登录的 <code>lark-cli</code>，以及当前用户在目标表的相应权限。使用支持 <code>sheets +workbook-import</code>、<code>+workbook-info</code>、<code>+sheet-info</code>、<code>+cells-get</code>、<code>+formula-verify</code> 和 <code>+cells-set</code> 的客户端。程序从 PATH 查找，也可在本机用环境变量 <code>LARK_CLI</code> 指定可执行文件的绝对路径。已经安装但没有找到时，07 会提示你把可信的 lark-cli.exe 拖进窗口，仅对本次运行生效。企业账号可能有额外的应用授权要求。</p>
+<table>
+<thead>
+<tr>
+<th>菜单</th>
+<th>操作</th>
+<th>会写入什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>找到原版模板</td>
+<td>仅打开本机目录。</td>
+</tr>
+<tr>
+<td>2</td>
+<td>新建副本</td>
+<td>先在本机用 <code>lark-cli auth status</code> 核对账号。输入「创建」后向当前账号导入一份原始模板，随后检查。已有副本请选 3。</td>
+</tr>
+<tr>
+<td>3</td>
+<td>检查自己的表</td>
+<td>粘贴有权使用的 <code>/sheets/</code> 电子表格链接，按表名定位四张表，检查表头、公式与抱枕利润，只读。</td>
+</tr>
+<tr>
+<td>4</td>
+<td>单件商品</td>
+<td>选美国或欧盟，填 SKU 编号和名称。表格链接留空可离线预览。</td>
+</tr>
+<tr>
+<td>5</td>
+<td>批量商品</td>
+<td>拖入 UTF-8 CSV 或本机整理的 JSON，按 4 的方式预览。每批最多写 50 行，完整欧盟四国一次可追加 12 个新 SKU。</td>
+</tr>
+</tbody></table>
+<p>CSV 示例可用记事本保存为 UTF-8 文本，长编号始终按文本处理。</p>
+<pre><code class="language-csv">SKU 编号,商品名称
+DEMO-BAG-01,演示收纳袋 小号
+</code></pre>
+<p>JSON 读取 <code>rows</code> 中的 <code>key</code> 和 <code>name</code>。用本机总控生成的 <code>prepared.json</code> 时保持同级 <code>images</code> 文件夹和原文件名。选择「带图」还需要 Pillow 和飞书上传权限，程序会列出图片清单，只在确认后上传对应的原图，含图片自带的元数据。请先核实图片授权。普通 CSV 和默认模式只追加文字。</p>
+<p>粘贴链接后核对工作簿标题、链接尾号、工作表、行号、商品和图片。输入本次确认码才会写入，直接回车取消。文字只写 A、C、D、E 列，带图会同时写 B 列。只选 A 至 J 为空的行，保留已有成本、备注及公式。按「SKU 编号 + 市场」跳过已有商品，同号异名、重复行或工作表结构异常时停止。请勿在预览和提交期间排序或与他人同时编辑同一批行。</p>
+<h2>给 Skill 的指令</h2>
+<blockquote>
+<p>用我自己的飞书电子表格先预览欧盟四国新 SKU。列出商品、国家、目标行和将跳过的记录，等我确认再写。</p>
+</blockquote>
+<p>在 Skill 根目录可运行下面的命令。请在本机替换「自己的电子表格链接」，不要把私密链接发到公开 Issue。</p>
+<pre><code class="language-powershell">python -B -X utf8 scripts/feishu.py template
+python -B -X utf8 scripts/feishu.py preview --market eu --sku DEMO-BAG-01 --name &quot;演示收纳袋 小号&quot;
+python -B -X utf8 scripts/feishu.py check --url &quot;自己的电子表格链接&quot;
+python -B -X utf8 scripts/feishu.py sync --market eu --url &quot;自己的电子表格链接&quot; --input &quot;商品.csv&quot;
+</code></pre>
+<p><code>create</code> 默认只说明导入内容，获得新建授权后追加 <code>--confirm 创建</code>。<code>sync</code> 默认只读预览，明确要求原图时在预览和写入命令都加 <code>--with-images</code>。获得本次授权后为同一命令追加 <code>--confirm 本次确认码</code>。先核对目标及待写行，写后以回读结果为准。</p>
+<ul>
+<li>导入超时先在云空间查找「跨境运营工作簿」。提交结果待核实时，按原行号人工核对，可能已有部分图片或单元格写入。避免直接重复执行。</li>
+<li>工作表超出预留行数时另建副本。程序仅处理模板内的预留行。初次测试建议使用空白副本，保留原表备份。</li>
+<li>本流程直接使用当前用户提供的电子表格链接，每次按表名重新定位。<strong>不要把本模板填入旧版美区工作流的「本机设置.json」</strong>，旧版同步开关可保持关闭。两套表的字段和计算逻辑不同。</li>
+</ul>
+</div></details><details id="order-guide"><summary>08　订单查询与结果说明</summary><div class="article-guide"><p>只读取当前买家本人有权查看的已知订单。不会点击付款、确认收货、申请退款或关闭交易。请自行完成登录或安全验证，保管好本机的订单号和查询结果。</p>
+<h2>第一次使用</h2>
+<ol>
+<li>在 Windows 解压完整包，双击 <code>08-1688订单状态查询.cmd</code>。输入 <strong>D</strong> 可先看三条虚构记录，不打开浏览器。</li>
+<li>正式查询先用普通 Google Chrome 登录自己的 1688 买家账号，再运行 08，粘贴订单号。多个号码用逗号或空格隔开，重复号码只查一次。每批最多 10 个，每个号码打开一个新窗口。</li>
+<li>保留新窗口在订单详情页。工具通过 Windows 界面自动化读取 Chrome 的可访问文本，核对详情页地址、订单号和当前状态。不会接管原有窗口。运行后可自行关闭订单页。</li>
+<li>查看订单号、当前状态、页面发货时间、北京时间和核对说明。脚本使用核对时的本机时钟。输入 <strong>Y</strong> 将五列另存为本机 TSV，回车跳过。位置为 <code>%LOCALAPPDATA%\CrossborderAI\Pro\订单查询</code>。</li>
+<li>要记录到飞书时，用记事本打开 TSV，跳过表头，复制数据行到<a href="skills/crossborder-ai-pro/assets/templates/%E8%B7%A8%E5%A2%83%E8%BF%90%E8%90%A5%E9%A3%9E%E4%B9%A6%E6%A8%A1%E6%9D%BF.xlsx">模板</a>「1688采购跟踪」的 <strong>A 至 E 列</strong>。先将 A 列设为文本，粘贴后核对长单号和前导零。F、G 列可填写 SKU 与备注。查询不会自动上传结果。</li>
+</ol>
+<h2>结果怎样判断</h2>
+<table>
+<thead>
+<tr>
+<th>输出</th>
+<th>判断依据</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>待付款、待发货、部分发货、已发货</td>
+<td>详情页明确显示的当前状态或完整状态句。</td>
+</tr>
+<tr>
+<td>交易成功、交易关闭</td>
+<td>有「当前状态」或「订单状态」等明确前缀。</td>
+</tr>
+<tr>
+<td>未核实</td>
+<td>未登录、无权限、地址或单号不符、页面未加载、当前状态缺失或冲突。请到详情页核实。</td>
+</tr>
+</tbody></table>
+<p>「未核实」不代表未发货。单独的流程图标签不能证明当前进度。多个发货时间可能对应多个包裹，此时只记录状态，时间留空并提示按包裹核对。时间按页面原文保留，缺少年份时不推测年份。</p>
+<h2>在 Skill 中运行</h2>
+<blockquote>
+<p>只查询我给出的 1688 采购单号。列出已发货、部分发货、待发货及未核实项，保留页面原始时间。不要做任何交易操作。</p>
+</blockquote>
+<p>在 Skill 根目录使用 Windows PowerShell。先跑第一条离线命令。第二条会打开真实页面，请把「本人订单号」换成自己的数字单号。批量查询可以在引号内用空格分隔。仅在需要本地报告时加 <code>-Export</code>。</p>
+<pre><code class="language-powershell">powershell.exe -NoProfile -File .\scripts\query-1688.ps1 -Demo
+powershell.exe -NoProfile -File .\scripts\query-1688.ps1 -OrderId &quot;本人订单号&quot;
+</code></pre>
+<p>真实查询有任何未核实项时退出码为 2，输入或环境错误为 1。浏览器界面、网址或平台文案变化都可能导致未核实。若 Windows 策略禁止本机脚本，请按本机管理要求核对文件来源和执行权限，也可手动打开订单详情记录结果。请勿为运行查询而关闭系统防护。</p>
+</div></details><details id="file-list"><summary>查找文件和功能　·　147 个文件</summary>
+<p>在解压目录中按下列路径查找，无需联网。也可以搜索用途。</p>
+<input type="search" id="lookup" aria-label="搜索文件名、目录或用途" placeholder="搜索文件名、目录或用途，例如 1688、利润、排期">
+<p id="hits" role="status">共 147 个文件</p>
+<ul aria-label="文件用途" tabindex="0"><li><span class="path">01-体验模拟店铺.cmd<small>根目录</small></span><span>用模拟店铺体验选图、样片和排期</span></li>
+<li><span class="path">02-环境检查.cmd<small>根目录</small></span><span>检查 Python、视频工具和本机工作区</span></li>
+<li><span class="path">03-初始化商业工作区.cmd<small>根目录</small></span><span>创建独立工作区并打开本机设置</span></li>
+<li><span class="path">04-启动选品看板.cmd<small>根目录</small></span><span>启动选品看板，跟踪店铺与商品销量</span></li>
+<li><span class="path">05-启动妙手设置.cmd<small>根目录</small></span><span>打开妙手设置服务，配置本人的店铺连接</span></li>
+<li><span class="path">06-启动视频工作台.cmd<small>根目录</small></span><span>启动视频工作台，制作、审核和安排发布</span></li>
+<li><span class="path">07-飞书建表与同步.cmd<small>根目录</small></span><span>导入自己的飞书副本，预览美区和欧盟四国 SKU</span></li>
+<li><span class="path">08-1688订单状态查询.cmd<small>根目录</small></span><span>只读查询 1688 订单状态和发货时间</span></li>
+<li><span class="path">安装Skill.cmd<small>根目录</small></span><span>选择安装到 Codex 或 Claude Code</span></li>
+<li><span class="path">.gitattributes<small>根目录</small></span><span>保留脚本和电子表格的原始字节</span></li>
+<li><span class="path">.gitignore<small>根目录</small></span><span>排除本机设置、工作区、缓存和订单查询导出</span></li>
+<li><span class="path">README.md<small>根目录</small></span><span>了解功能范围、下载入口、安装方法与问题反馈</span></li>
+<li><span class="path">install.py<small>根目录</small></span><span>将校验后的 Skill 复制到所选用户目录，保留已有版本</span></li>
+<li><span class="path">开始使用.html<small>根目录</small></span><span>离线播放样片，查看入口说明、利润示例和联系方式</span></li>
+<li><span class="path">文件说明.md<small>根目录</small></span><span>查找启动项、源码、模板、示例和测试文件</span></li>
+<li><span class="path">README.md<small>tests</small></span><span>查看不联网的自动化测试方法</span></li>
+<li><span class="path">orders.tests.ps1<small>tests</small></span><span>检查 1688 状态判断、订单号和五列导出</span></li>
+<li><span class="path">test_feishu.py<small>tests</small></span><span>检查示例利润、隔离账号、重复追加和写后回读</span></li>
+<li><span class="path">README.md<small>示例</small></span><span>按演练步骤查看原图、选图结果、脚本和回执</span></li>
+<li><span class="path">crop-01-1.jpg<small>示例</small></span><span>第一张原图中去掉促销文字后保留的灯体</span></li>
+<li><span class="path">crop.html<small>示例</small></span><span>浏览原图及裁剪取舍</span></li>
+<li><span class="path">crop.json<small>示例</small></span><span>记录裁剪区域、保留和舍弃原因</span></li>
+<li><span class="path">final_hook_video.mp4<small>示例</small></span><span>播放 15 秒磁吸补光灯竖屏样片</span></li>
+<li><span class="path">final_poster.jpg<small>示例</small></span><span>样片的静态封面</span></li>
+<li><span class="path">keep-02.jpg<small>示例</small></span><span>整张保留的桌面场景</span></li>
+<li><span class="path">preview-1.jpg<small>示例</small></span><span>第一张商品图的审阅预览</span></li>
+<li><span class="path">preview-2.jpg<small>示例</small></span><span>第二张商品图的审阅预览</span></li>
+<li><span class="path">preview-3.jpg<small>示例</small></span><span>第三张商品图的审阅预览</span></li>
+<li><span class="path">script.txt<small>示例</small></span><span>查看演练所用脚本</span></li>
+<li><span class="path">source-01.png<small>示例</small></span><span>含促销文字的灯体原图，用于演示裁剪</span></li>
+<li><span class="path">source-02.png<small>示例</small></span><span>桌面场景原图，用于演示整图保留</span></li>
+<li><span class="path">source-03.png<small>示例</small></span><span>纯促销信息原图，用于演示舍弃</span></li>
+<li><span class="path">全流程审阅.html<small>示例</small></span><span>对照选图、分镜、成片及模拟排期</span></li>
+<li><span class="path">演练回执.json<small>示例</small></span><span>保存虚构商品、任务号、素材引用及演练结果</span></li>
+<li><span class="path">SKILL.md<small>skills/crossborder-ai-pro</small></span><span>说明何时调用总控、如何选择工具以及哪些操作需要授权</span></li>
+<li><span class="path">openai.yaml<small>skills/crossborder-ai-pro/agents</small></span><span>定义 Skill 名称、简介和默认提示语</span></li>
+<li><span class="path">runtime-manifest.json<small>skills/crossborder-ai-pro/assets</small></span><span>记录原运行文件和各模块说明的 SHA-256 校验值</span></li>
+<li><span class="path">demo.md<small>skills/crossborder-ai-pro/references</small></span><span>了解如何重跑虚构店铺演练</span></li>
+<li><span class="path">feishu.md<small>skills/crossborder-ai-pro/references</small></span><span>导入副本、理解抱枕示例及按 SKU 同步</span></li>
+<li><span class="path">orders.md<small>skills/crossborder-ai-pro/references</small></span><span>查询 1688 订单并将五列结果记入采购表</span></li>
+<li><span class="path">setup.md<small>skills/crossborder-ai-pro/references</small></span><span>准备依赖、工作区和本机服务</span></li>
+<li><span class="path">store.md<small>skills/crossborder-ai-pro/references</small></span><span>从选品、查重到采集、履约和上架</span></li>
+<li><span class="path">video.md<small>skills/crossborder-ai-pro/references</small></span><span>从商品原件到视频审核、排期和回查</span></li>
+<li><span class="path">demo.py<small>skills/crossborder-ai-pro/scripts</small></span><span>运行本机演练，保存演练报告</span></li>
+<li><span class="path">feishu.py<small>skills/crossborder-ai-pro/scripts</small></span><span>按表名定位副本、预览并核对美区和欧盟商品</span></li>
+<li><span class="path">order-status.ps1<small>skills/crossborder-ai-pro/scripts</small></span><span>识别当前状态、核对单号与发货时间并导出五列结果</span></li>
+<li><span class="path">pro.py<small>skills/crossborder-ai-pro/scripts</small></span><span>检查依赖、创建独立工作区、启动服务及查看回执</span></li>
+<li><span class="path">query-1688.ps1<small>skills/crossborder-ai-pro/scripts</small></span><span>在本人已登录的 Chrome 打开并读取指定订单</span></li>
+<li><span class="path">douyin.jpg<small>skills/crossborder-ai-pro/assets/contact</small></span><span>硬核羊群主的抖音码</span></li>
+<li><span class="path">wechat.jpg<small>skills/crossborder-ai-pro/assets/contact</small></span><span>用于问题反馈或咨询定制的微信二维码</span></li>
+<li><span class="path">联系作者.html<small>skills/crossborder-ai-pro/assets/contact</small></span><span>查看微信、抖音、谷歌邮箱与反馈建议</span></li>
+<li><span class="path">跨境运营飞书模板.xlsx<small>skills/crossborder-ai-pro/assets/templates</small></span><span>包含美国、欧盟、1688 采购跟踪与说明，附一行德国站抱枕示例</span></li>
+<li><span class="path">CLAUDE.md<small>skills/crossborder-ai-pro/assets/runtime/ai提示词库</small></span><span>约定按商品原件核对规格、卖点和写稿范围</span></li>
+<li><span class="path">README.md<small>skills/crossborder-ai-pro/assets/runtime/ai提示词库</small></span><span>规定原图、脚本和规格如何交接</span></li>
+<li><span class="path">入库格式.md<small>skills/crossborder-ai-pro/assets/runtime/ai提示词库</small></span><span>定义文件名、脚本章节、原图引用和改稿编号</span></li>
+<li><span class="path">README.md<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>从选稿、制作到审核，按账号与时区安排发布</span></li>
+<li><span class="path">agy-writer.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>把商品原文、图片与写稿要求交给本机 agy</span></li>
+<li><span class="path">batch-options.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>检查批量任务的市场、生成参数和限制</span></li>
+<li><span class="path">batch-report.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>汇总批次状态、成片位置和核对记录</span></li>
+<li><span class="path">catalog.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>扫描脚本章节，建立稿件与参考图索引</span></li>
+<li><span class="path">content.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>按目标渠道调整文案中的购物提示</span></li>
+<li><span class="path">dispatch.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>解析任务指令，串联选稿、制作、核验和分发</span></li>
+<li><span class="path">generation-choice.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>检查候选生成方案并记录实际生成结果</span></li>
+<li><span class="path">hook-media.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>核验并准备已提供的开场素材和可选音频</span></li>
+<li><span class="path">ledger.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>管理运行目录、批次记录与任务回执</span></li>
+<li><span class="path">live-check.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>按已有任务标识向发布服务核实进度</span></li>
+<li><span class="path">prefs.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>读取偏好、检查配置并生成发布标题</span></li>
+<li><span class="path">production.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>调用视频工作台，保存制作过程与结果</span></li>
+<li><span class="path">publisher-adapter.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>对接发布服务，检查账号与提交回执</span></li>
+<li><span class="path">routing.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>按时区、账号和时间间隔分配候选档期</span></li>
+<li><span class="path">verify-final.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>发布前复查目标成片</span></li>
+<li><span class="path">workflow-copy.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>隔离工作流副本，支持离线演练</span></li>
+<li><span class="path">writer.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分发助手</small></span><span>读取写稿模型顺序，检查写稿任务和稿件位置</span></li>
+<li><span class="path">README.md<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>提供视频、图文、配音和发布工作台</span></li>
+<li><span class="path">account-market.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>匹配工作台账号与市场</span></li>
+<li><span class="path">account-schedule.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>展示各账号的排期和可用时段</span></li>
+<li><span class="path">archive.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>记录素材、稿件与成片的归档信息</span></li>
+<li><span class="path">carousel-plan.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>校验多图轮播的页序与图片计划</span></li>
+<li><span class="path">fx-batch-voice.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>处理批量配音和后期选项</span></li>
+<li><span class="path">image-download.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>下载并保存在工作台生成的图片</span></li>
+<li><span class="path">image-drafts.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>校验并保存各市场的图文草稿</span></li>
+<li><span class="path">image-post-form.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>组织图文发布表单和输入项</span></li>
+<li><span class="path">image-publish.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>处理图文发布界面与结果反馈</span></li>
+<li><span class="path">imagegen.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>读取绘图服务设置并处理图片生成</span></li>
+<li><span class="path">imagetext.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>组织工作台的图文编辑流程</span></li>
+<li><span class="path">index.html<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>视频和图文工作台页面入口</span></li>
+<li><span class="path">labels.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>保存提示词标签与标识</span></li>
+<li><span class="path">launch.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>检查端口并启动本地 Bun 服务</span></li>
+<li><span class="path">lingtu-case-config.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>管理灵途案例服务的本机配置</span></li>
+<li><span class="path">lingtu-case-pages.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>管理案例相册、分页和图片文件</span></li>
+<li><span class="path">lingtu-inspirations.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>读取灵途提供的参考案例</span></li>
+<li><span class="path">miaoshou_image.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>从妙手读取并整理商品图片</span></li>
+<li><span class="path">model-pricing.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>在工作台展示模型费用信息</span></li>
+<li><span class="path">product-context.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>清理并核对随任务传递的商品上下文</span></li>
+<li><span class="path">prompt-management.mjs<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>读取和管理工作台的提示词目录</span></li>
+<li><span class="path">promptgen.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>组合脚本、配音和字幕生成请求</span></li>
+<li><span class="path">pub.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>管理发布页面、任务查询和操作反馈</span></li>
+<li><span class="path">publisher.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>校验素材、账号和时区，连接发布平台</span></li>
+<li><span class="path">server.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>提供本机接口、任务执行与结果查询</span></li>
+<li><span class="path">speech.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>配置语音服务并生成配音</span></li>
+<li><span class="path">ux.css<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>定义工作台布局、颜色和响应式样式</span></li>
+<li><span class="path">ux.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>处理工作台设置、素材选择与制作交互</span></li>
+<li><span class="path">video-import.ts<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>校验并导入外部视频素材</span></li>
+<li><span class="path">workbench-markets.js<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手</small></span><span>定义工作台可用市场和对应选项</span></li>
+<li><span class="path">README.md<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化</small></span><span>连接自己的妙手账号，查询采集箱和店铺商品</span></li>
+<li><span class="path">collect_detail.py<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化</small></span><span>获取采集箱明细并校验页面结果</span></li>
+<li><span class="path">miaoshou.py<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化</small></span><span>在本机保存授权信息并请求妙手开放平台</span></li>
+<li><span class="path">product_detail.py<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化</small></span><span>读取在售商品或采集箱的图文资料</span></li>
+<li><span class="path">server.py<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化</small></span><span>提供本机设置和连接测试服务</span></li>
+<li><span class="path">README.md<small>skills/crossborder-ai-pro/assets/runtime/总控</small></span><span>核对同款和 SKU，衔接妙手、上架与商品交接</span></li>
+<li><span class="path">README.md<small>skills/crossborder-ai-pro/assets/runtime/选品程序</small></span><span>监控商品和店铺，按采集时间计算销量变化</span></li>
+<li><span class="path">dashboard.css<small>skills/crossborder-ai-pro/assets/runtime/选品程序</small></span><span>定义看板布局和状态样式</span></li>
+<li><span class="path">dashboard.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序</small></span><span>展示店铺、商品、采集进度与确认操作</span></li>
+<li><span class="path">index.html<small>skills/crossborder-ai-pro/assets/runtime/选品程序</small></span><span>选品看板页面入口</span></li>
+<li><span class="path">records.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序</small></span><span>提供新工作区的空记录入口</span></li>
+<li><span class="path">sales-metrics.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序</small></span><span>按可比较的采集快照计算销量变化</span></li>
+<li><span class="path">shops.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序</small></span><span>提供看板店铺配置入口</span></li>
+<li><span class="path">generate_sample_assets.py<small>skills/crossborder-ai-pro/scripts/example/视频工作台与分发_Demo</small></span><span>在演练中生成虚构商品素材</span></li>
+<li><span class="path">server.py<small>skills/crossborder-ai-pro/scripts/example/视频工作台与分发_Demo</small></span><span>提供本机模拟制作及分发服务</span></li>
+<li><span class="path">post_fx.py<small>skills/crossborder-ai-pro/assets/runtime/ai视频分工助手/scripts</small></span><span>调用本地媒体工具完成视频后期处理</span></li>
+<li><span class="path">cdp_browser.py<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化/scripts</small></span><span>连接当前使用者专用的本地浏览器窗口</span></li>
+<li><span class="path">ui_api.py<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化/scripts</small></span><span>管理本人授权的妙手页面会话</span></li>
+<li><span class="path">app.js<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化/web</small></span><span>处理设置页表单、状态显示与测试操作</span></li>
+<li><span class="path">index.html<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化/web</small></span><span>妙手连接设置页面</span></li>
+<li><span class="path">style.css<small>skills/crossborder-ai-pro/assets/runtime/妙手自动化/web</small></span><span>设置页表单与消息样式</span></li>
+<li><span class="path">buyer_prices.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>比对同一买家视角下的美区商品价格</span></li>
+<li><span class="path">collect_skus.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>按日期整理妙手已采集商品和规格</span></li>
+<li><span class="path">confirmed_batch.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>核对已确认商品的采集、上架及可选旧表同步</span></li>
+<li><span class="path">dispatch_product.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>交接商品原文、规格和未修改的原图</span></li>
+<li><span class="path">listing_brand.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>结合商品证据核对目标店铺的品牌要求</span></li>
+<li><span class="path">sheet_skus.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>对接符合旧版美区结构的专用计算表</span></li>
+<li><span class="path">sku_images.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>核验规格图片并生成本地带图商品清单</span></li>
+<li><span class="path">style_catalog.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>读取店内不同状态的商品和上架历史</span></li>
+<li><span class="path">style_guard.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>检查同款和重复记录，判断能否继续</span></li>
+<li><span class="path">us_listing.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>准备美区商品草稿并按授权执行上架</span></li>
+<li><span class="path">us_promotion.py<small>skills/crossborder-ai-pro/assets/runtime/总控/gateway</small></span><span>管理单店单商品促销并核对平台结果</span></li>
+<li><span class="path">lib.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序/collector</small></span><span>启动本地采集环境并打开目标页面</span></li>
+<li><span class="path">login.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序/collector</small></span><span>打开需要使用者自行登录的窗口</span></li>
+<li><span class="path">runner.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序/collector</small></span><span>调度店铺采集和商品记录更新</span></li>
+<li><span class="path">schedule.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序/collector</small></span><span>安排采集阶段、时间间隔与失败重试</span></li>
+<li><span class="path">scrape.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序/collector</small></span><span>从页面提取商品卡片与销量数据</span></li>
+<li><span class="path">store.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序/collector</small></span><span>读取店铺数据并安全保存采集结果</span></li>
+<li><span class="path">targets.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序/collector</small></span><span>管理目标链接、监控列表和确认记录</span></li>
+<li><span class="path">shop-samples.js<small>skills/crossborder-ai-pro/assets/runtime/选品程序/data</small></span><span>提供空的店铺样本入口</span></li>
+<li><span class="path">media_crop.py<small>skills/crossborder-ai-pro/scripts/example/总控/gateway</small></span><span>按演练选图结果裁剪原图</span></li>
+<li><span class="path">test_demo_pipeline.py<small>skills/crossborder-ai-pro/scripts/example/总控/gateway</small></span><span>测试演练视频流程</span></li>
+<li><span class="path">video_pipeline.py<small>skills/crossborder-ai-pro/scripts/example/总控/gateway</small></span><span>连接演练商品、素材、脚本及模拟任务</span></li>
+</ul></details>
+<script>
+const search=document.getElementById('lookup'), counter=document.getElementById('hits');
+const rows=Array.from(document.querySelectorAll('#file-list li'));
+search.addEventListener('input',function(){
+ const term=search.value.trim().toLowerCase();let count=0;
+ for(const row of rows){row.hidden=!row.textContent.toLowerCase().includes(term);if(!row.hidden)count++}
+ counter.textContent=count?'找到 '+count+' 个文件':'没有匹配的文件，请换个词试试。';
+});
+function reveal(){const el=document.getElementById(location.hash.slice(1));if(el&&el.tagName==='DETAILS')el.open=true;}
+window.addEventListener('hashchange',reveal);reveal();
+for(const link of document.querySelectorAll('a[href^="#"]'))link.addEventListener('click',()=>{const el=document.getElementById(link.hash.slice(1));if(el&&el.tagName==='DETAILS')el.open=true;});
+</script><section class="console"><p class="tag">本地安装　 /　Codex 与 Claude Code</p><h2>双击「安装Skill.cmd」</h2><p>输入 1 安装到 Codex，输入 2 安装到 Claude Code。不会覆盖已有版本。也可以在本目录打开 PowerShell，用 GitHub CLI 安装。Claude Code 用户把 codex 改为 claude-code。</p><pre>gh skill install --from-local . crossborder-ai-pro --agent codex --scope user</pre><p>也可把 skills 目录中的 <strong>crossborder-ai-pro</strong> 文件夹复制到 <code>%USERPROFILE%\.agents\skills</code>，已有同名版本先备份。打开新对话试试这句话</p><pre>请用 $crossborder-ai-pro 检查本机依赖和工作区，先不要连接店铺或发布。</pre></section><section class="note"><h2>正式操作前先核对</h2><p>工作区　<code>%LOCALAPPDATA%\CrossborderAI\Pro\workspace</code></p><p>配置自己的账号和模型。上架促销、飞书同步、付费出片及平台发布初始关闭。仅按本次授权开启。广告与达人建联未接入。</p></section><section class="console" id="model-links"><p class="tag">可选服务　/　作者邀请链接</p><h2>看海与文本模型 API</h2><p><strong>已有自己的渠道，可以直接用自己的，无需通过邀请链接注册。</strong></p>
 <p><a href="https://yioapp.top/?ref=KH32132FB988" target="_blank" rel="noopener noreferrer">看海 · 注册与获取密钥 ↗</a>　用于视频生成。打开视频工作台，进入「设置 → 视频与配音服务 → 看海密钥」。</p>
 <p><a href="https://api.ooapi.cc/register?aff=ZM7X4XS6BX78" target="_blank" rel="noopener noreferrer">OOAPI · 注册文本模型 API ↗</a>　用于标题和提示词。进入「设置 → 文本模型」，填写接口地址、API Key 和型号 ID。</p>
 <p>本地演练无需注册。第三方服务可能收费。接口地址请按服务商后台说明填写，别把注册链接粘到接口地址栏。密钥只在自己的电脑上填写。</p></section>
 <section id="contact" aria-labelledby="contactTitle">
 <div><span class="tag">硬核羊群主　/　问题反馈与企业定制</span>
 <h2 id="contactTitle">有问题反馈，加微信</h2>
+<div class="quicklinks"><a href="mailto:yminckn2@gmail.com">谷歌邮箱　yminckn2@gmail.com</a></div>
 <p>扫码加好友时备注「问题反馈」。请说明版本号、操作步骤和遇到的问题，有报错可以附上打码后的截图。</p>
 <p>这套工具和渠道信息仅作个人非商业化分享，工具免费使用。需要按店铺规则查重、对接现有飞书表格，或给多个账号设置不同的审核流程，可以加微信聊聊。另行委托的开发按需求单独报价。</p>
 <p><strong>需要定制？备注「跨境 AI 定制」</strong></p>
@@ -18,29 +376,89 @@
 <p class="safety">说清流程就好。请勿发送密码、验证码、Cookie、密钥或客户隐私资料。</p></div>
 <div class="cards"><figure><a href="skills/crossborder-ai-pro/assets/contact/wechat.jpg"><img src="skills/crossborder-ai-pro/assets/contact/wechat.jpg" alt="微信好友二维码，点击查看原图"></a><figcaption>有问题反馈，加微信<span>也可咨询企业定制</span></figcaption></figure>
 <figure><a href="skills/crossborder-ai-pro/assets/contact/douyin.jpg"><img src="skills/crossborder-ai-pro/assets/contact/douyin.jpg" alt="硬核羊群主的抖音码，点击查看原图"></a><figcaption>抖音 · 硬核羊群主<span>抖音号 Yminckn</span></figcaption></figure>
-<span class="hint">点击图片可查看原图。用手机浏览时，可以保存图片，再用微信或抖音从相册识别。</span></div></section><details><summary>首次接入和环境依赖</summary><pre># 首次接入
-
-1. 首版使用 Windows 10 或 11。先准备 Python 3.10 或更高版本和 Pillow。运行 python -m pip install Pillow 可补装图片处理库。演示优先使用系统 FFmpeg 生成 MP4，无 FFmpeg 时输出动态样片。
-2. 在 Skill 目录运行 python -B -X utf8 scripts/pro.py init，再运行 python -B -X utf8 scripts/pro.py check。首次初始化仅在本机创建空工作区。工作区在 %LOCALAPPDATA%\CrossborderAI\Pro\workspace。执行 python -B -X utf8 scripts/pro.py settings 可打开该目录。再次 init 会保留原设置。配置文件用 UTF-8 保存，编号保留为字符串。
-3. 在工作区用记事本打开「本机设置.json」。按用到的模块填写店铺、表格、账号范围。四个写入或费用开关初始都关闭。确认要做某一项时才改为 true，任务完毕可以改回 false。只在各自设置页输入自己的 API 凭据。不要分享初始化后的工作区。
-4. 下表的命令均从 Skill 目录执行。每个服务用一个终端，保留窗口，另开浏览器访问表中地址。按 Ctrl+C 停止自己打开的服务。若端口被占用，请先确认现有服务归属，勿复用另一份总控的服务。
-
-| 使用场景 | 依赖和命令 | 操作 |
-|---|---|---|
-| 销量监控 | Node.js 24 或更新、Chrome 和 Playwright。执行 python scripts/pro.py start watch | 打开 http://127.0.0.1:8796/ 。首次启动暂停，未填入任何监控对象。若缺少浏览器依赖，在工作区的「选品程序」目录执行 npm install --no-save playwright。 |
-| 妙手 | 执行 python scripts/pro.py start erp | 打开 http://127.0.0.1:18791/ ，在自己的电脑上保存密钥并测试连接。仅处理有权使用的店铺。 |
-| 妙手店铺页面 | 上述密钥与店铺页面授权分别配置 | 需要页面数据时，经使用者同意，运行 python scripts/pro.py erp-login，由本人在专用窗口登录妙手。明确同意关联当前账号后运行 python scripts/pro.py --confirm erp-sync erp-sync。关闭该专用窗口。会话资料仅保存在当前 Windows 用户下，过期后需本人重新登录。 |
-| 飞书 | 需能从终端调用并已登录的 lark-cli | 在设置里填入目标表格 Token 和工作表 ID。先核对「选品和店铺操作」中的表结构。无需飞书时保持关闭。 |
-| 写稿 | Node.js 和已登录的 Antigravity CLI（agy） | 先用 agy models 查本机可用型号，把实际 ID 按优先顺序填入工作区「ai视频分发助手/agy写稿模型顺序.json」的 JSON 数组。不预设第三方账号或模型。 |
-| 视频和分发 | Node.js、Bun、FFmpeg、FFprobe。执行 python scripts/pro.py start video | 打开 http://127.0.0.1:8787/ 。按需在工作台配置生成渠道和灵途，核实账号市场。缺少服务时使用本地演示。 |
-
-## 核对边界
-
-- 演示不依赖本机设置。正式版同时有配套程序和 Skill 命令。命令的确认选项只约束该入口，勿把它当成账号权限系统。直接使用第三方后台或工作台其他功能可能产生额外调用费。
-- 仅供使用者本机操作。首次在空目录验收，正式操作前核对服务指向和店铺身份。不要在公共电脑上配置。若需迁移，先备份业务目录并重新授权，当前版本没有自动迁移和联网激活。
-- 广告投放与达人建联没有随包提供可独立执行的工具。连接外部平台后，实际可用性取决于账号权限、余额、客户端版本和平台接口。
-
-</pre></details><details><summary>选品、查重与上架</summary><pre># 选品和店铺操作
+<span class="hint">点击图片查看原图，保存后可以用微信或抖音从相册识别。</span></div></section><details><summary>首次接入和环境依赖</summary><div class="article-guide"><ol>
+<li>推荐使用 Windows 10 或 11。先准备 Python 3.10 或更高版本和 Pillow。运行 <code>python -m pip install Pillow</code> 可补装图片处理库。演示优先使用系统 FFmpeg 生成 MP4，无 FFmpeg 时输出动态样片。</li>
+<li>在 Skill 目录运行 <code>python -B -X utf8 scripts/pro.py init</code>，再运行 <code>python -B -X utf8 scripts/pro.py check</code>。首次初始化仅在本机创建空工作区。工作区在 <code>%LOCALAPPDATA%\CrossborderAI\Pro\workspace</code>。执行 <code>python -B -X utf8 scripts/pro.py settings</code> 可打开该目录。再次 init 会保留原设置。配置文件用 UTF-8 保存，编号保留为字符串。</li>
+<li>在工作区用记事本打开「本机设置.json」。按用到的模块填写店铺和账号范围。新模板直接使用 07，旧版表格字段留空即可。四个写入或费用开关初始都关闭。确认要做某一项时才改为 true，任务完毕可以改回 false。只在各自设置页输入自己的 API 凭据。不要分享初始化后的工作区。</li>
+<li>下表的命令均从 Skill 目录执行。每个服务用一个终端，保留窗口，另开浏览器访问表中地址。按 Ctrl+C 停止自己打开的服务。若端口被占用，请先确认现有服务归属，勿复用另一份总控的服务。</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>使用场景</th>
+<th>依赖和命令</th>
+<th>操作</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>销量监控</td>
+<td>Node.js 24 或更新、Chrome 和 Playwright。执行 <code>python scripts/pro.py start watch</code></td>
+<td>打开 <a href="http://127.0.0.1:8796/">http://127.0.0.1:8796/</a> 。首次启动暂停，未填入任何监控对象。若缺少浏览器依赖，在工作区的「选品程序」目录执行 <code>npm install --no-save playwright</code>。</td>
+</tr>
+<tr>
+<td>妙手</td>
+<td>执行 <code>python scripts/pro.py start erp</code></td>
+<td>打开 <a href="http://127.0.0.1:18791/">http://127.0.0.1:18791/</a> ，在自己的电脑上保存密钥并测试连接。仅处理有权使用的店铺。</td>
+</tr>
+<tr>
+<td>妙手店铺页面</td>
+<td>上述密钥与店铺页面授权分别配置</td>
+<td>需要页面数据时，经使用者同意，运行 <code>python scripts/pro.py erp-login</code>，由本人在专用窗口登录妙手。明确同意关联当前账号后运行 <code>python scripts/pro.py --confirm erp-sync erp-sync</code>。关闭该专用窗口。会话资料仅保存在当前 Windows 用户下，过期后需本人重新登录。</td>
+</tr>
+<tr>
+<td>飞书通用模板</td>
+<td><a href="#sheet-guide">导入和检查指南</a></td>
+<td>可直接手动导入 XLSX。运行 07 或用 <code>python scripts/feishu.py menu</code> 自动导入时需本机已登录的 lark-cli。</td>
+</tr>
+<tr>
+<td>1688 采购</td>
+<td><a href="#order-guide">只读查询指南</a></td>
+<td>使用 Windows PowerShell 和普通 Chrome。先用 08 的 D 选项体验。</td>
+</tr>
+<tr>
+<td>旧版美区飞书同步</td>
+<td>需能从终端调用并已登录的 lark-cli</td>
+<td>在设置里填入目标表格 Token 和工作表 ID。先核对「选品和店铺操作」中的表结构。无需飞书时保持关闭。</td>
+</tr>
+<tr>
+<td>写稿</td>
+<td>Node.js 和已登录的 Antigravity CLI（agy）</td>
+<td>先用 <code>agy models</code> 查本机可用型号，把实际 ID 按优先顺序填入工作区「ai视频分发助手/agy写稿模型顺序.json」的 JSON 数组。不预设第三方账号或模型。</td>
+</tr>
+<tr>
+<td>视频和分发</td>
+<td>Node.js、Bun、FFmpeg、FFprobe。执行 <code>python scripts/pro.py start video</code></td>
+<td>打开 <a href="http://127.0.0.1:8787/">http://127.0.0.1:8787/</a> 。按需在工作台配置生成渠道和灵途，核实账号市场。缺少服务时使用本地演示。</td>
+</tr>
+</tbody></table>
+<h2>看海与文本模型 API</h2>
+<table>
+<thead>
+<tr>
+<th>用途</th>
+<th>邀请链接</th>
+<th>在视频工作台填写的位置</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>视频生成</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://yioapp.top/?ref=KH32132FB988">看海 · 注册与获取密钥</a></td>
+<td>设置 → 视频与配音服务 → 看海密钥</td>
+</tr>
+<tr>
+<td>标题和提示词</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://api.ooapi.cc/register?aff=ZM7X4XS6BX78">OOAPI · 注册文本模型 API</a></td>
+<td>设置 → 文本模型 → 接口地址、API Key、型号 ID</td>
+</tr>
+</tbody></table>
+<p>这套工具和渠道信息仅作个人非商业化分享，工具免费使用。 <strong>已有自己的渠道，可以直接用自己的，无需通过邀请链接注册。</strong> 以上是可选的邀请链接，第三方服务可能收费。本地演练无需注册。接口地址请按服务商后台说明填写，别把注册链接粘到接口地址栏。密钥只在自己的电脑上填写。</p>
+<h2>核对边界</h2>
+<ul>
+<li>演示不依赖本机设置。正式版同时有配套程序和 Skill 命令。命令的确认选项只约束该入口，勿把它当成账号权限系统。直接使用第三方后台或工作台其他功能可能产生额外调用费。</li>
+<li>仅供使用者本机操作。首次在空目录验收，正式操作前核对服务指向和店铺身份。不要在公共电脑上配置。若需迁移，先备份业务目录并重新授权，当前版本没有自动迁移和联网激活。</li>
+<li>广告投放与达人建联没有随包提供可独立执行的工具。连接外部平台后，实际可用性取决于账号权限、余额、客户端版本和平台接口。</li>
+</ul>
+</div></details><details><summary>选品、查重与上架</summary><pre># 选品和店铺操作
 
 从 首次接入 准备需要的服务。以下 SOURCE 是 19 位美区来源商品号，SHOP 是妙手内部店铺编号。切勿把来源号、采集箱号、本店在售号或平台店铺编号互换。
 
@@ -109,4 +527,4 @@
 - **进度回查**　用 python scripts/pro.py dispatch lookup LT_ID 查本地记录。需要查已提交任务的远端状态时用 python scripts/pro.py dispatch status LT_ID。核对本地 runs 记账和平台回执，区分未提交、定时排期、已发布及失败。状态未知不得用新编号重发。
 - **挂车或改变默认设置**　仅按用户明确的长期选择，在工作区「ai视频分发助手/preferences.json」的 products 中按完整商品名设置 channel 为 shop，product 包含 productId、source（SHOP 或 SHOWCASE）和不超过 30 字的 title。核对挂车来源、本店在售号与授权，重新运行 choices。不要覆盖 sourceDir、workbenchRoot 和原有历史。
 
-</pre></details><footer>跨境 AI 总控　·　Windows 本地版<span>1.0.1</span></footer></main></body></html>
+</pre></details><footer>跨境 AI 总控　·　Windows 本地版<span>1.1.0</span></footer></main></body></html>
