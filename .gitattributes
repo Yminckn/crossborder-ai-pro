@@ -3,3 +3,7 @@
 *.jpg binary
 *.png binary
 *.mp4 binary
+# Preserve spreadsheet contents and local Windows launch scripts.
+*.xlsx binary
+*.cmd -text
+*.ps1 -text
