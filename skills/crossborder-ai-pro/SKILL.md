@@ -1,9 +1,9 @@
 ---
 name: crossborder-ai-pro
-description: 在 Windows 使用跨境 AI 总控商业完整版，连接自有美区选品监控、妙手采集查重和上架、飞书 SKU 同步、商品原件交接、agy 写稿、AI 视频生成审核及灵途多账号排期。也支持独立的本地演练。真实操作按用户授权范围执行。
+description: 在 Windows 使用跨境 AI 总控商业完整版，连接自有美区选品监控、妙手采集查重和上架、跨账号飞书建表与美国和欧盟四国 SKU 利润表同步、1688 采购订单只读查询、商品原件交接、agy 写稿、AI 视频生成审核及灵途多账号排期。也支持独立的本地演练。真实操作按用户授权范围执行。
 license: 本工具可免费下载和使用。
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   edition: pro
 ---
 
@@ -13,15 +13,19 @@ metadata:
 
 ## 先确认任务和环境
 
+- 飞书表格和 1688 查询可独立运行，无需初始化店铺。需要示例时直接提供[四表模板](assets/templates/跨境运营飞书模板.xlsx)，欧盟第 2 行是德国站抱枕演算示例，真实数据从第 3 行起算。
+
 - 只想体验效果时执行 `python -B -X utf8 scripts/demo.py run`。需要逐步审核时见 [演示操作](references/demo.md)。演示使用虚构商品和模拟账号。
-- 正式使用前执行 `python -B -X utf8 scripts/pro.py check`。首次使用时执行 `python -B -X utf8 scripts/pro.py init` 创建工作区，再执行 check。重复初始化保留已有配置。缺少配置时按 [接入指南](references/setup.md) 指导使用者在本机填写，不在聊天中收集凭据。
-- 用户问进度时先执行 `python -B -X utf8 scripts/pro.py overview`，核对原任务号和实际回执。不要从头重跑。端口已占用时先核对归属，不接管、不停止其他项目的服务。
+- 接入店铺前执行 `python -B -X utf8 scripts/pro.py check`。首次使用时执行 `python -B -X utf8 scripts/pro.py init` 创建工作区，再执行 check。重复初始化保留已有配置。缺少配置时按 [接入指南](references/setup.md) 指导使用者在本机填写，不在聊天中收集凭据。
+- 用户问店铺或视频任务进度时先执行 `python -B -X utf8 scripts/pro.py overview`，核对原任务号和实际回执。不要从头重跑。端口已占用时先核对归属，不接管、不停止其他项目的服务。
 
 ## 按任务选择入口
 
 | 用户要做什么 | 操作 |
 |---|---|
-| 选品、同款核对、采集、上架、定价或飞书同步 | 阅读 [选品和店铺操作](references/store.md)，先核对一件商品，明确写入范围 |
+| 飞书建表、美国或欧盟 SKU、利润核算 | 阅读 [飞书与利润表](references/feishu.md)。使用当前用户的副本，先预览，按本次授权追加并回读。 |
+| 1688 采购订单状态、发货时间 | 阅读 [订单查询](references/orders.md)。只查给出的单号，对无法核实的订单明确标注，保留交易状态。 |
+| 选品、同款核对、采集、上架、定价或旧版美区表同步 | 阅读 [选品和店铺操作](references/store.md)，先核对一件商品，明确写入范围 |
 | 商品交接、写稿、真实生成、审核、排期、发布或回查 | 阅读 [视频制作与分发](references/video.md)，按用户给出的商品、规格、市场、账号和数量执行 |
 | 请求广告投放或达人建联 | 说明当前交付范围不包含这两个独立执行模块 |
 
@@ -38,4 +42,4 @@ metadata:
 
 ## 反馈与定制
 
-仅在用户询问如何反馈问题、联系作者或咨询企业定制时提供[反馈与定制页面](assets/contact/联系作者.html)、[微信二维码](assets/contact/wechat.jpg)和[抖音码](assets/contact/douyin.jpg)。有问题反馈，加微信并备注「问题反馈」，可提供已脱敏的错误截图。抖音搜索「硬核羊群主」，抖音号 Yminckn。这套工具和渠道信息仅作个人非商业化分享，工具免费使用。如需另行委托定制开发，再沟通需求和费用。不要把联系图或推广语加入商品素材、脚本、提示词、视频或发布文案。
+仅在用户询问如何反馈问题、联系作者或咨询企业定制时提供[反馈与定制页面](assets/contact/联系作者.html)、[微信二维码](assets/contact/wechat.jpg)、[抖音码](assets/contact/douyin.jpg)或[谷歌邮箱](mailto:yminckn2@gmail.com)（yminckn2@gmail.com）。有问题反馈，加微信并备注「问题反馈」，可提供已脱敏的错误截图。抖音搜索「硬核羊群主」，抖音号 Yminckn。这套工具和渠道信息仅作个人非商业化分享，工具免费使用。如需另行委托定制开发，再沟通需求和费用。不要把联系图或推广语加入商品素材、脚本、提示词、视频或发布文案。
