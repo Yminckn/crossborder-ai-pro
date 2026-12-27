@@ -9,3 +9,11 @@ node_modules/
 **/config.json
 **/preferences.json
 **/本机设置.json
+# Keep working copies, personal SKU lists and query exports local.
+**/订单查询/
+**/采购状态-*.tsv
+**/prepared.json
+**/*-prepared.json
+**/~$*.xlsx
+**/跨境运营工作簿*.xlsx
+**/workspace/
