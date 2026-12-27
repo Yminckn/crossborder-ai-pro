@@ -8,7 +8,7 @@ BASE=Path(os.environ.get('LOCALAPPDATA',str(Path.home()))) / 'CrossborderAI' / '
 ROOT=BASE/'workspace'
 CFG=ROOT/'本机设置.json'
 BIN=SKILL/'assets'/'runtime'
-VERSION='1.0.0'  # Workspace format shared by releases 1.0.0 and 1.0.1.
+VERSION='1.0.0'  # Keep the original 1.0 workspace and its user settings.
 GATE=ROOT/'总控'/'gateway'
 WATCH=ROOT/'选品程序'
 ERP=ROOT/'妙手自动化'
@@ -29,7 +29,8 @@ def manifest():
     for rel,expected in m.items():
         src=BIN/rel
         require(src.resolve().is_relative_to(BIN.resolve()) and src.is_file() and digest(src)==expected,'文件校验失败 '+rel)
-    return m
+    # The module guides are part of the download, never part of a live prompt library.
+    return {rel:digest for rel,digest in m.items() if not rel.endswith('/README.md')}
 def check_workspace():
     require(CFG.is_file(),'请先运行 init 建立独立工作区')
     require(not ROOT.is_symlink() and read(ROOT/'version.json').get('version')==VERSION,'工作区版本不一致，请保留原目录并联系交付者')
@@ -79,6 +80,9 @@ def runtime(name):
     opts={'bun':[Path.home()/'.bun/bin/bun.exe',Path.home()/'.cherrystudio/bin/bun.exe'],
           'agy':[Path(os.environ.get('LOCALAPPDATA',''))/'agy/bin/agy.exe'],
           'chrome':[Path(os.environ.get('PROGRAMFILES',r'C:\Program Files'))/'Google/Chrome/Application/chrome.exe']}
+    if name=='lark-cli':
+        from feishu import find_cli
+        return find_cli()
     return shutil.which(name) or next((str(p) for p in opts.get(name,[]) if p.is_file()),None)
 def need(name):
     x=runtime(name)
@@ -94,8 +98,10 @@ def free(port):
         try:s.bind(('127.0.0.1',port));return True
         except OSError:return False
 def check():
-    print('跨境 AI 总控  |  商业完整版  1.0.1  ·  工作区  '+VERSION)
+    print('跨境 AI 总控  |  商业完整版  1.1.0  ·  工作区  '+VERSION)
     print('通过校验的配套文件',len(manifest()))
+    print('07 飞书模板','已找到' if (SKILL/'assets/templates/跨境运营飞书模板.xlsx').is_file() else '缺少')
+    print('08 订单查询','已找到' if all((SKILL/'scripts'/f).is_file() for f in ['order-status.ps1','query-1688.ps1']) else '缺少')
     print('Python',sys.version.split()[0],'Windows',os.name=='nt')
     print('Pillow','已安装' if importlib.util.find_spec('PIL') else '缺少')
     for tool in ['node','chrome','bun','ffmpeg','ffprobe','agy','lark-cli']:
@@ -107,7 +113,7 @@ def check():
     if runtime('node'):
         cp=subprocess.run([need('node'),'-p','require.resolve("playwright")'],cwd=WATCH,capture_output=True,timeout=12)
         print('选品 Playwright','已找到' if cp.returncode==0 else '未找到项目依赖，启动时将检查 Codex 运行库')
-    for desc,ok in [('店铺编号',cfg.get('妙手店铺编号') and cfg.get('平台店铺编号')),('飞书目标',cfg.get('飞书表格Token') and cfg.get('飞书工作表ID')),('写稿模型顺序',read(DISP/'agy写稿模型顺序.json')),('发布账号范围',cfg.get('允许发布的美区账号'))]:
+    for desc,ok in [('店铺编号',cfg.get('妙手店铺编号') and cfg.get('平台店铺编号')),('旧版美区飞书目标（07 无需填写）',cfg.get('飞书表格Token') and cfg.get('飞书工作表ID')),('写稿模型顺序',read(DISP/'agy写稿模型顺序.json')),('发布账号范围',cfg.get('允许发布的美区账号'))]:
         print(desc,'已填写' if ok else '待设置')
     for key in ['启用飞书同步','允许真实上架和促销','允许付费出片','允许平台发布']:print(key,'开启' if cfg.get(key) is True else '关闭')
     for port in (8796,18791,8787):print(port,'空闲' if free(port) else '已占用，核对使用者')
