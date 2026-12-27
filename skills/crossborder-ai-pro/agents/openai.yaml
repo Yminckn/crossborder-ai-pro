@@ -1,0 +1,5 @@
+interface:
+  display_name: "跨境 AI 总控 · 商业完整版"
+  short_description: "核对选品、店铺和商品资料，生成并审核视频，按授权安排美区账号发布。"
+  brand_color: "#3155AF"
+  default_prompt: "请用 $crossborder-ai-pro 检查本机依赖和工作区，先不要连接店铺或发布。"

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env*
+*.bin
+node_modules/
+**/.sync-cache/
+**/.browser-profile/
+**/runs/
+**/config.json
+**/preferences.json
+**/本机设置.json

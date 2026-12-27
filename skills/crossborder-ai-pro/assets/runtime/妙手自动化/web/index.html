@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API 密钥设置 · 妙手自动化</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header><div class="bar"><span class="brand"><b aria-hidden="true">妙</b>妙手自动化</span><span class="local">本机工作台</span></div></header>
+  <main>
+    <div class="heading"><h1>API 密钥设置</h1><p>连接你的妙手开放平台应用。</p></div>
+    <div class="layout">
+      <section class="form-panel" aria-labelledby="form-title">
+        <div class="section-head"><h2 id="form-title">应用凭据</h2><span id="state">读取中</span></div>
+        <form id="settings" autocomplete="off">
+          <label for="key">AppKey <small>应用标识</small></label>
+          <input id="key" required spellcheck="false" autocapitalize="none" placeholder="粘贴 AppKey">
+          <label for="secret">AppSecret <small>应用密钥</small></label>
+          <div class="secret"><input id="secret" type="password" required autocomplete="new-password" spellcheck="false" placeholder="粘贴 AppSecret"><button id="reveal" class="reveal" type="button" aria-controls="secret" aria-pressed="false">显示</button></div>
+          <p id="hint" class="hint">密钥将由当前 Windows 用户加密保存在本机。</p>
+          <div class="actions"><button id="save" type="submit" class="primary" disabled>保存密钥</button><button type="button" id="test" disabled>测试连接</button></div>
+        </form>
+        <p id="feedback" role="status" aria-live="polite"></p>
+      </section>
+      <aside aria-labelledby="guide"><h2 id="guide">在哪里获取密钥？</h2>
+        <ol><li>用主账号登录妙手开放平台。</li><li>创建或选择应用，查看 AppKey 和 AppSecret。</li><li>申请店铺列表接口权限，保存密钥后测试连接。</li></ol>
+        <a href="https://erp.91miaoshou.com/open_platform.html" target="_blank" rel="noreferrer">打开妙手开放平台 <span aria-hidden="true">↗</span></a>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

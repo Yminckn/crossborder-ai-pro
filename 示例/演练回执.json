@@ -1,0 +1,112 @@
+{
+  "batch": "V-20261227-142432-142d98",
+  "product": {
+    "id": "1739900001234567890",
+    "name": "磁吸补光灯",
+    "sku": "Warm White - 1 Pack",
+    "market": "US"
+  },
+  "library": {
+    "promptId": "Seedance25_磁吸补光灯_gw1758d055180b_20261227.md#1",
+    "promptFile": "Seedance25_磁吸补光灯_gw1758d055180b_20261227.md",
+    "promptKey": "bee7c53bbebb",
+    "references": [
+      {
+        "file": "keep-02.jpg",
+        "label": "商品主图 1",
+        "src": 2,
+        "sha256": "c70122a841f089294057fc9e519e321689d5152e510ffbc4a03e34947ffffd34",
+        "mode": "keep"
+      },
+      {
+        "file": "crop-01-1.jpg",
+        "label": "磁吸补光灯纯净主体特写",
+        "src": 1,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 540,
+          "h": 1000,
+          "label": "磁吸补光灯纯净主体特写"
+        },
+        "pixels": [
+          0,
+          0,
+          486,
+          900
+        ],
+        "sha256": "140a149124e547d2badaf7cd3c49d32807843e75e612f2d0ca0ad31ed8cfc5d3",
+        "previewFile": "model-crop-01-1.jpg",
+        "mode": "crop"
+      }
+    ]
+  },
+  "production": {
+    "ok": true,
+    "videoId": "demo_c15696d364f0d6",
+    "format": "mp4",
+    "duration": 15,
+    "width": 720,
+    "height": 1280,
+    "sourceSha256": "a968c247ece2e2b79851eaf603af98e22197db56511e6b03b9a83736b7dbbc22",
+    "videoSha256": "c5160f08edf5af5dff7836907ae17f326e3ea9d848af07b4dfd592faffbfd5fd",
+    "hookApplied": {
+      "text": "Wait till this lamp unfolds!",
+      "start": 0,
+      "seconds": 3,
+      "style": "cream-pill-upper"
+    },
+    "localFile": "final_hook_video.mp4"
+  },
+  "publishPlan": {
+    "ok": true,
+    "route": {
+      "selectedAccount": {
+        "accountId": "US_BIZ_02",
+        "creatorId": "DEMO_US_CREATOR_BETA",
+        "username": "@cozydesk_us_lab",
+        "country": "US",
+        "channel": "TIKTOK_BUSINESS"
+      },
+      "quotaSnapshot": {
+        "@dailyhome_us_alpha": {
+          "used": 3,
+          "limit": 3,
+          "status": "FULL_SKIPPED"
+        },
+        "@cozydesk_us_lab": {
+          "used": 1,
+          "limit": 3,
+          "status": "SELECTED"
+        }
+      },
+      "minGapMinutes": 90,
+      "scheduledLocal": "2026-12-27 12:00:00 PST",
+      "scheduledTz": "America/Los_Angeles",
+      "scheduledAtMs": 1798401600000
+    },
+    "validation": {
+      "draftId": "draft_fe85978446dfa710",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "当前为演练预检模式（submitted=false），未对外网账号发起真实发帖"
+      ],
+      "payloadPreview": {
+        "creatorId": "DEMO_US_CREATOR_BETA",
+        "platform": "TIKTOK_BUSINESS",
+        "mediaType": "VIDEO",
+        "videoSha256": "c5160f08edf5af5dff7836907ae17f326e3ea9d848af07b4dfd592faffbfd5fd",
+        "title": "Cleaned up my messy desk cables with one magnetic snap. #DeskSetup #HomeOfficeFinds #TikTokShopFinds #StudyTok",
+        "scheduledTz": "America/Los_Angeles",
+        "scheduledAt": 1798401600000,
+        "tiktokBusiness": {
+          "aigc": true,
+          "attachProductCart": false
+        }
+      }
+    },
+    "submitted": false
+  },
+  "说明": "虚构商品本地演练，已移除机器路径。本目录含最终样片和海报。"
+}

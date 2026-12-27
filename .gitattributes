@@ -1,0 +1,5 @@
+# Preserve the exact bytes checked by runtime-manifest.json and the installer.
+* -text
+*.jpg binary
+*.png binary
+*.mp4 binary
