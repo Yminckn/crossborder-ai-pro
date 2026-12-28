@@ -4,7 +4,7 @@
 
 **这套工具和渠道信息仅作个人非商业化分享，工具免费使用。** 抖音搜索 **硬核羊群主**（`Yminckn`），[有问题反馈或需要定制，加微信](#反馈与定制)。
 
-[下载 Windows 完整包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v1.1.0/crossborder-ai-pro-1.1.0-windows.zip)　·　[下载独立 Skill](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v1.1.0/crossborder-ai-pro-1.1.0.skill)　·　[直接下载飞书表格](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v1.1.0/crossborder-ai-pro-1.1.0-feishu.xlsx)　·　[查看全部版本和校验值](https://github.com/Yminckn/crossborder-ai-pro/releases)
+[下载 Windows 完整包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v1.1.1/crossborder-ai-pro-1.1.1-windows.zip)　·　[下载独立 Skill](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v1.1.1/crossborder-ai-pro-1.1.1.skill)　·　[直接下载飞书表格](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v1.1.1/crossborder-ai-pro-1.1.1-feishu.xlsx)　·　[查看全部版本和校验值](https://github.com/Yminckn/crossborder-ai-pro/releases)
 
 ## 从这里开始
 
@@ -12,10 +12,16 @@
 | --- | --- | --- |
 | 初次体验 | 解压后打开 [开始使用.html](开始使用.html) | 15 秒样片、模拟店铺、操作指南和离线文件搜索。 |
 | 核算商品利润 | [07 飞书建表与同步](skills/crossborder-ai-pro/references/feishu.md) | 自己账号下的工作簿，美国一行、欧盟四国各一行。可先手动导入 XLSX。 |
-| 核对采购进度 | [08 订单状态查询](skills/crossborder-ai-pro/references/orders.md) | 用本人的 1688 订单号查当前状态和发货时间。输入 D 先看离线演练。 |
+| 核对采购进度 | [08 订单状态查询](skills/crossborder-ai-pro/references/orders.md) | 粘贴 1688 买家页的完整订单号，核对当前状态和发货时间。输入 D 可离线体验。 |
 | 找源码和说明 | [逐项文件说明](文件说明.md) | 按用途找到 8 个启动入口、6 个业务模块、样例、测试和安装程序。 |
 
-**v1.1.0**　[Windows 完整包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v1.1.0/crossborder-ai-pro-1.1.0-windows.zip) 有 147 个文件，[独立 Skill](skills/crossborder-ai-pro/) 有 113 个文件。六个业务模块都在 [assets/runtime](skills/crossborder-ai-pro/assets/runtime/)，每个模块都有中文文件说明。
+**v1.1.1**　[Windows 完整包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v1.1.1/crossborder-ai-pro-1.1.1-windows.zip) 有 147 个文件，[独立 Skill](skills/crossborder-ai-pro/) 有 113 个文件。六个业务模块都在 [assets/runtime](skills/crossborder-ai-pro/assets/runtime/)，每个模块都有中文文件说明。
+
+### 1688 查单更新
+
+v1.1.1 已适配新版订单详情页。用 Chrome 登录自己的买家账号，从[我的订单](https://air.1688.com/app/ctf-page/trade-order-list/buyer-order-list.html)复制完整订单号，双击 **08** 并粘贴。工具会核对网址、正文单号和当前状态。进度条上的「交易成功」不能单独作为依据。
+
+使用旧版的朋友可以将完整包解压到新文件夹，直接运行新版 08，无需重新建飞书表。遇到「未核实」，先看[查单排查步骤](skills/crossborder-ai-pro/references/orders.md)。[下载旧版 v1.1.0](https://github.com/Yminckn/crossborder-ai-pro/releases/tag/v1.1.0)。
 
 ### 用一行抱枕试算利润
 
@@ -92,10 +98,10 @@
 
 ~~~powershell
 # Codex
-gh skill install Yminckn/crossborder-ai-pro crossborder-ai-pro@v1.1.0 --agent codex --scope user
+gh skill install Yminckn/crossborder-ai-pro crossborder-ai-pro@v1.1.1 --agent codex --scope user
 
 # Claude Code
-gh skill install Yminckn/crossborder-ai-pro crossborder-ai-pro@v1.1.0 --agent claude-code --scope user
+gh skill install Yminckn/crossborder-ai-pro crossborder-ai-pro@v1.1.1 --agent claude-code --scope user
 ~~~
 
 也可将下载的 `.skill` 文件副本改为 `.zip` 后解压，把含有 `SKILL.md` 的整个 `crossborder-ai-pro` 文件夹放到 `%USERPROFILE%\.agents\skills`（Codex）或 `%USERPROFILE%\.claude\skills`（Claude Code）。安装后新开对话。独立 Skill 包含运行文件、飞书模板、1688 查询脚本、[演练说明](skills/crossborder-ai-pro/references/demo.md)和微信、抖音两张联系原图及邮箱。需要双击启动和预览样片时，请下载 Windows 完整包。
