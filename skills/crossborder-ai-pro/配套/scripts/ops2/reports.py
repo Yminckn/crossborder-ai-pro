@@ -81,7 +81,7 @@ footer{margin:28px 0 0;padding-top:15px;border-top:1px solid var(--line);color:#
 """
 def html(title,badge,body):
     return ('<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+
-        e(title)+' · 跨境运营台</title><style>'+STYLE+'</style></head><body><main><header><b>跨境 AI 总控　 /　 2.1.0</b><span class="tag">'+
+        e(title)+' · 跨境运营台</title><style>'+STYLE+'</style></head><body><main><header><b>跨境 AI 总控　 /　 2.1.1</b><span class="tag">'+
         e(badge)+'</span></header><h1>'+e(title)+'</h1>'+body+'<footer>跨境运营台　·　保留任务编号以便回查。结果仅保存在本机，分享前请核对账号和业务信息。</footer></main></body></html>').encode('utf-8')
 def href(path):return quote(Path(path).as_posix(),safe='/-.')
 

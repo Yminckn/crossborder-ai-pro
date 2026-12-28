@@ -12,7 +12,7 @@ import tempfile
 import urllib.request
 import zipfile
 
-VERSION='2.1.0'
+VERSION='2.1.1'
 SLUG='crossborder-ai-pro'
 URL=f'https://github.com/Yminckn/{SLUG}/releases/download/v{VERSION}/{SLUG}-{VERSION}-windows.zip'
 ROOT=Path(__file__).resolve().parent

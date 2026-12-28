@@ -51,7 +51,7 @@ def public_check(row,vid,html=None):
     out={'url':url,'public':'待核实','card':'待核实' if row.get('productId') else '未挂车','checkedAt':now()}
     if html is None:
         try:
-            req=Request(url,headers={'Accept':'text/html','User-Agent':'CrossborderAI/2.1.0 public-link-check'})
+            req=Request(url,headers={'Accept':'text/html','User-Agent':'CrossborderAI/2.1.1 public-link-check'})
             with build_opener(NoRedirect()).open(req,timeout=15) as r:
                 need(r.status==200 and r.headers.get_content_type()=='text/html','未读取公开页面')
                 raw=r.read(3000001)

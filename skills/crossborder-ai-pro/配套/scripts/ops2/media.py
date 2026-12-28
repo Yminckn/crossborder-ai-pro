@@ -32,7 +32,7 @@ def download(u,destination,limit,expected):
     need(not destination.exists(),'保留原文件，请核对已有回执')
     temp=None
     try:
-        client.request('GET',u.path,headers={'Accept':'video/mp4','User-Agent':'CrossborderAI/2.1.0 owner-media'})
+        client.request('GET',u.path,headers={'Accept':'video/mp4','User-Agent':'CrossborderAI/2.1.1 owner-media'})
         data=client.getresponse()
         need(data.status==200 and data.headers.get_content_type() in ('video/mp4','application/octet-stream'),'请使用无需重定向的授权原文件')
         n=int(data.getheader('Content-Length','0'))
