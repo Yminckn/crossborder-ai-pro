@@ -98,7 +98,7 @@ def free(port):
         try:s.bind(('127.0.0.1',port));return True
         except OSError:return False
 def check():
-    print('跨境 AI 总控  |  商业完整版  1.1.0  ·  工作区  '+VERSION)
+    print('跨境 AI 总控  |  商业完整版  1.1.1  ·  工作区  '+VERSION)
     print('通过校验的配套文件',len(manifest()))
     print('07 飞书模板','已找到' if (SKILL/'assets/templates/跨境运营飞书模板.xlsx').is_file() else '缺少')
     print('08 订单查询','已找到' if all((SKILL/'scripts'/f).is_file() for f in ['order-status.ps1','query-1688.ps1']) else '缺少')
