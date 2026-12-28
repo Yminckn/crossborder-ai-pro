@@ -5,7 +5,7 @@ import hashlib,shutil,sys
 NAME='crossborder-ai-pro'
 SRC=Path(__file__).resolve().parent/'skills'/NAME
 def main():
-    print('本地安装  /  '+NAME+'  ·  1.1.0')
+    print('本地安装  /  '+NAME+'  ·  1.1.1')
     print('个人非商业化分享，可使用自己的渠道。\n有问题反馈，加微信。打开「开始使用.html」可扫码反馈或咨询定制。抖音「硬核羊群主」 Yminckn。谷歌邮箱 yminckn2@gmail.com。')
     print('1   Codex  ·  用户目录 .agents/skills')
     print('2   Claude Code  ·  用户目录 .claude/skills')
