@@ -1,0 +1,28 @@
+{
+  "action": "sourcing",
+  "requestId": "job-10",
+  "template": true,
+  "note": "仅整理事实已核实的无品牌商品，尺码与测量依据由你提供。无需某项可在 JSON 中移除。",
+  "query": {
+    "url": "",
+    "title": ""
+  },
+  "inventory": [],
+  "listing": {
+    "product": "",
+    "facts": [
+      ""
+    ],
+    "removeTerms": [],
+    "unbrandedConfirmed": false,
+    "evidence": ""
+  },
+  "sizes": [
+    {
+      "uk": "",
+      "eu": "",
+      "cm": "",
+      "evidence": ""
+    }
+  ]
+}

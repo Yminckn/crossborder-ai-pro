@@ -1,0 +1,73 @@
+{
+  "action": "edit",
+  "requestId": "demo-08",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "items": [
+    {
+      "id": "LAMP-US-A",
+      "market": "us",
+      "authorized": true,
+      "file": "@example/media/lamp.mp4",
+      "lufs": -13,
+      "captions": [
+        {
+          "text": "Folding desk light\nA closer look",
+          "end": 2.7,
+          "position": "bottom",
+          "margin": 0.18
+        }
+      ],
+      "cuts": [
+        {
+          "start": 0,
+          "end": 3
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "closeUp": true,
+          "target": 1.25,
+          "zoom": 1.18
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "speed": 1.25
+        }
+      ]
+    },
+    {
+      "id": "LAMP-US-B",
+      "market": "us",
+      "authorized": true,
+      "file": "@example/media/lamp.mp4",
+      "lufs": -13,
+      "captions": [
+        {
+          "text": "See the hinge",
+          "end": 2.4,
+          "position": "bottom",
+          "margin": 0.18
+        }
+      ],
+      "cuts": [
+        {
+          "start": 1,
+          "end": 4
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "closeUp": true,
+          "target": 1.4,
+          "zoom": 1.12
+        },
+        {
+          "start": 9,
+          "end": 14
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "action": "edit",
+  "requestId": "job-27",
+  "template": true,
+  "note": "镜头时间按原片填写，字幕位置按剪后成片。无需配音或配乐可留空。",
+  "items": [
+    {
+      "id": "cut-1",
+      "market": "us",
+      "file": "",
+      "authorized": false,
+      "voice": "",
+      "music": "",
+      "musicRights": false,
+      "musicStart": 0,
+      "lufs": -13,
+      "cuts": [
+        {
+          "start": 0,
+          "end": 3,
+          "speed": 1,
+          "zoom": 1
+        }
+      ],
+      "captions": [
+        {
+          "text": "",
+          "start": 0,
+          "end": 2.5,
+          "position": "top",
+          "margin": 0.12
+        }
+      ]
+    }
+  ]
+}

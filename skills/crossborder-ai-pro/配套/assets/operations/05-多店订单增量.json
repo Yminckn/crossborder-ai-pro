@@ -1,0 +1,73 @@
+{
+  "action": "orders",
+  "requestId": "demo-05",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "mode": "compare",
+  "stores": [
+    {
+      "shopId": "110",
+      "market": "us"
+    },
+    {
+      "shopId": "201",
+      "market": "de"
+    }
+  ],
+  "beforeAt": "2026-05-14T00:00:00Z",
+  "capturedAt": "2026-05-14T06:00:00Z",
+  "before": [
+    {
+      "shopId": "110",
+      "site": "US",
+      "platform": "tiktok",
+      "platformOrderSn": "A100",
+      "productId": "4100",
+      "appPackageNo": "X01",
+      "orderStatus": "待发货",
+      "orderedAt": "2026-05-10T18:00:00Z"
+    }
+  ],
+  "orders": [
+    {
+      "shopId": "110",
+      "site": "US",
+      "platform": "tiktok",
+      "platformOrderSn": "A100",
+      "productId": "4100",
+      "appPackageNo": "X01",
+      "orderStatus": "已发货",
+      "orderedAt": "2026-05-10T18:00:00Z"
+    },
+    {
+      "shopId": "110",
+      "site": "US",
+      "platform": "tiktok",
+      "platformOrderSn": "A100",
+      "productId": "4100",
+      "appPackageNo": "X02",
+      "orderStatus": "已发货",
+      "orderedAt": "2026-05-10T18:00:00Z"
+    },
+    {
+      "shopId": "201",
+      "site": "DE",
+      "platform": "tiktok",
+      "platformOrderSn": "A100",
+      "productId": "4200",
+      "appPackageNo": "Y01",
+      "orderStatus": "待发货",
+      "orderedAt": "2026-05-14T04:00:00Z"
+    },
+    {
+      "shopId": "201",
+      "site": "DE",
+      "platform": "tiktok",
+      "platformOrderSn": "A101",
+      "productId": "4200",
+      "appPackageNo": "Y02",
+      "orderStatus": "待发货",
+      "orderedAt": ""
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "action": "write",
+  "requestId": "job-22",
+  "template": true,
+  "note": "先通过 product 按原样交接商品，再填写写稿任务文件夹中的相对路径。试写仅处理一份。",
+  "trial": true,
+  "tasks": [
+    {
+      "task": "",
+      "market": "us"
+    }
+  ]
+}

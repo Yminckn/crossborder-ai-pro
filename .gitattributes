@@ -1,9 +1,6 @@
-# Preserve the exact bytes checked by runtime-manifest.json and the installer.
+# 保持源码与发行校验清单的字节一致，Windows 入口已保存为 CRLF
 * -text
-*.jpg binary
 *.png binary
-*.mp4 binary
-# Preserve spreadsheet contents and local Windows launch scripts.
+*.jpg binary
 *.xlsx binary
-*.cmd -text
-*.ps1 -text
+*.mp4 binary

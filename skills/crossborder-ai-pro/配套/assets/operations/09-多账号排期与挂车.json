@@ -1,0 +1,186 @@
+{
+  "action": "schedule",
+  "requestId": "demo-09",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "operation": "plan",
+  "asOf": "2026-05-14T06:00:00Z",
+  "accounts": [
+    {
+      "id": "300",
+      "creatorId": "400",
+      "username": "sample_us",
+      "country": "US",
+      "channel": "shop",
+      "kind": "channel"
+    },
+    {
+      "id": "301",
+      "creatorId": "401",
+      "username": "sample_de",
+      "country": "DE",
+      "channel": "shop",
+      "kind": "official"
+    },
+    {
+      "id": "302",
+      "creatorId": "402",
+      "username": "sample_fr",
+      "country": "FR",
+      "channel": "shop",
+      "kind": "white"
+    },
+    {
+      "id": "303",
+      "creatorId": "403",
+      "username": "sample_it",
+      "country": "IT",
+      "channel": "shop",
+      "kind": "channel"
+    },
+    {
+      "id": "304",
+      "creatorId": "404",
+      "username": "sample_es",
+      "country": "ES",
+      "channel": "business",
+      "kind": "business"
+    },
+    {
+      "id": "305",
+      "creatorId": "405",
+      "username": "sample_usa2",
+      "country": "US",
+      "channel": "shop",
+      "kind": "official"
+    }
+  ],
+  "items": [
+    {
+      "videoId": "LAMP-US-A",
+      "market": "us",
+      "channel": "shop",
+      "scriptId": "M01-us",
+      "title": "folding desk light · A",
+      "product": {
+        "productId": "1100000000000000001",
+        "source": "SHOWCASE",
+        "title": "folding desk light"
+      }
+    },
+    {
+      "videoId": "LAMP-US-B",
+      "market": "us",
+      "channel": "shop",
+      "scriptId": "M01-us",
+      "title": "folding desk light · B",
+      "product": {
+        "productId": "1100000000000000001",
+        "source": "SHOWCASE",
+        "title": "folding desk light"
+      }
+    },
+    {
+      "videoId": "LAMP-DE-A",
+      "market": "de",
+      "channel": "shop",
+      "scriptId": "M01-de",
+      "title": "Tischlampen · A",
+      "product": {
+        "productId": "1100000000000000002",
+        "source": "SHOWCASE",
+        "title": "Tischlampen"
+      }
+    },
+    {
+      "videoId": "LAMP-DE-B",
+      "market": "de",
+      "channel": "shop",
+      "scriptId": "M01-de",
+      "title": "Tischlampen · B",
+      "product": {
+        "productId": "1100000000000000002",
+        "source": "SHOWCASE",
+        "title": "Tischlampen"
+      }
+    },
+    {
+      "videoId": "LAMP-FR-A",
+      "market": "fr",
+      "channel": "shop",
+      "scriptId": "M01-fr",
+      "title": "lampe pliable · A",
+      "product": {
+        "productId": "1100000000000000003",
+        "source": "SHOWCASE",
+        "title": "lampe pliable"
+      }
+    },
+    {
+      "videoId": "LAMP-FR-B",
+      "market": "fr",
+      "channel": "shop",
+      "scriptId": "M01-fr",
+      "title": "lampe pliable · B",
+      "product": {
+        "productId": "1100000000000000003",
+        "source": "SHOWCASE",
+        "title": "lampe pliable"
+      }
+    },
+    {
+      "videoId": "LAMP-IT-A",
+      "market": "it",
+      "channel": "shop",
+      "scriptId": "M01-it",
+      "title": "lampada pieghevole · A",
+      "product": {
+        "productId": "1100000000000000004",
+        "source": "SHOWCASE",
+        "title": "lampada pieghevole"
+      }
+    },
+    {
+      "videoId": "LAMP-IT-B",
+      "market": "it",
+      "channel": "shop",
+      "scriptId": "M01-it",
+      "title": "lampada pieghevole · B",
+      "product": {
+        "productId": "1100000000000000004",
+        "source": "SHOWCASE",
+        "title": "lampada pieghevole"
+      }
+    },
+    {
+      "videoId": "LAMP-ES-A",
+      "market": "es",
+      "channel": "business",
+      "scriptId": "M01-es",
+      "title": "lámpara plegable · A"
+    },
+    {
+      "videoId": "LAMP-ES-B",
+      "market": "es",
+      "channel": "business",
+      "scriptId": "M01-es",
+      "title": "lámpara plegable · B"
+    }
+  ],
+  "hours": [
+    9,
+    12,
+    15,
+    18,
+    21
+  ],
+  "minGapMin": 90,
+  "history": [
+    {
+      "username": "sample_us",
+      "creatorId": "400",
+      "scheduledAt": "2026-05-14T16:30:00Z",
+      "status": "SCHEDULED"
+    }
+  ]
+}

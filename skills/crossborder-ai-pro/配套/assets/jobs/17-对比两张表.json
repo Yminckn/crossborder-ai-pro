@@ -1,0 +1,18 @@
+{
+  "action": "orders",
+  "requestId": "job-17",
+  "template": true,
+  "note": "导入两次导出的同口径订单，保留编号文本与时区。",
+  "mode": "compare",
+  "stores": [
+    {
+      "shopId": "",
+      "market": "us"
+    }
+  ],
+  "before": "上次订单.csv",
+  "orders": "本次订单.csv",
+  "beforeAt": "",
+  "capturedAt": "",
+  "orderOffset": ""
+}

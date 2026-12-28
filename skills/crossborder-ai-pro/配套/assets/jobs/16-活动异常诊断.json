@@ -1,0 +1,16 @@
+{
+  "action": "flash",
+  "requestId": "job-16",
+  "template": true,
+  "note": "从已有平台回执读取错误原因，不会修改已有折扣。",
+  "operation": "diagnose",
+  "rows": [
+    {
+      "productId": "",
+      "skuId": "",
+      "type": "秒杀",
+      "code": "",
+      "reason": ""
+    }
+  ]
+}

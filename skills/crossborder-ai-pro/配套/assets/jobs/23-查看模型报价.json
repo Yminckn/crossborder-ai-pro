@@ -1,0 +1,13 @@
+{
+  "action": "pricing",
+  "requestId": "job-23",
+  "template": true,
+  "note": "使用当前工作台的 kanhai 或 autonimbus 查询，目录以实时返回为准。不会发起生成。",
+  "provider": "kanhai",
+  "size": "720x1280",
+  "seconds": [
+    10,
+    15,
+    30
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "stats",
+  "requestId": "job-33",
+  "template": true,
+  "note": "cache 读取工作台已有统计。需要联系平台时改为 refresh 并先核对查询范围和费用。",
+  "operation": "cache",
+  "market": "all",
+  "order": "recent",
+  "limit": 20
+}

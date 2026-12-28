@@ -1,0 +1,8 @@
+{
+  "action": "stats",
+  "requestId": "job-32",
+  "template": true,
+  "note": "按编号去重，缺少播放量的作品会单列。",
+  "operation": "import",
+  "rows": "作品记录.csv"
+}

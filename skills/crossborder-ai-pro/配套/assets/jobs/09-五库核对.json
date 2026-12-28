@@ -1,0 +1,39 @@
+{
+  "action": "sourcing",
+  "requestId": "job-09",
+  "template": true,
+  "note": "逐库填写快照日期时间和条数，导入含 bucket、id、title、url、image 的本地明细表。只需链接时可把 images 清空。",
+  "query": {
+    "url": "",
+    "images": [],
+    "title": ""
+  },
+  "inventory": "库存.csv",
+  "snapshots": [
+    {
+      "bucket": "在售",
+      "at": "",
+      "total": 0
+    },
+    {
+      "bucket": "下架",
+      "at": "",
+      "total": 0
+    },
+    {
+      "bucket": "草稿",
+      "at": "",
+      "total": 0
+    },
+    {
+      "bucket": "采集箱",
+      "at": "",
+      "total": 0
+    },
+    {
+      "bucket": "放弃库",
+      "at": "",
+      "total": 0
+    }
+  ]
+}

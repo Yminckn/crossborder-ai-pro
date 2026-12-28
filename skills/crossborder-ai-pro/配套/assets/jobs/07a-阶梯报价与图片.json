@@ -1,0 +1,28 @@
+{
+  "action": "photos",
+  "requestId": "job-07a",
+  "template": true,
+  "note": "对照同规格的不同起订量。填写本次件数、各档人民币单价和对应总运费。报价须有供应商依据，平台不会收到下单请求。",
+  "images": [
+    ""
+  ],
+  "catalog": [
+    {
+      "url": "",
+      "title": "",
+      "image": ""
+    }
+  ],
+  "quantity": 1,
+  "quotes": [
+    {
+      "url": "",
+      "sourceSkuId": "",
+      "variant": "",
+      "minQty": 1,
+      "priceCNY": "",
+      "freightCNY": "",
+      "evidence": ""
+    }
+  ]
+}

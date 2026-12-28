@@ -1,0 +1,60 @@
+{
+  "action": "photos",
+  "requestId": "demo-02",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "quantity": 24,
+  "quotes": [
+    {
+      "url": "https://detail.1688.com/offer/100000000001.html",
+      "sourceSkuId": "301",
+      "variant": "奶白",
+      "minQty": 1,
+      "priceCNY": "7.50",
+      "freightCNY": "8",
+      "evidence": "虚构报价 A"
+    },
+    {
+      "url": "https://detail.1688.com/offer/100000000001.html",
+      "sourceSkuId": "301",
+      "variant": "奶白",
+      "minQty": 20,
+      "priceCNY": "6.60",
+      "freightCNY": "6",
+      "evidence": "虚构报价 A2"
+    },
+    {
+      "url": "https://detail.1688.com/offer/100000000002.html",
+      "sourceSkuId": "302",
+      "variant": "白",
+      "minQty": 30,
+      "priceCNY": "6.10",
+      "freightCNY": "9",
+      "evidence": "虚构报价 B"
+    }
+  ],
+  "images": [
+    "@example/media/source-02.png",
+    "@example/media/keep-02.jpg"
+  ],
+  "catalog": [
+    {
+      "title": "折叠灯 · 示意正面",
+      "url": "https://detail.1688.com/offer/100000000001.html",
+      "images": [
+        "@example/media/source-02.png",
+        "@example/media/source-01.png"
+      ]
+    },
+    {
+      "title": "折叠灯 · 详情参考",
+      "url": "https://shop.tiktok.com/us/pdp/1100000000000000001",
+      "image": "@example/media/source-02.png"
+    },
+    {
+      "title": "灯具 · 其他视角",
+      "url": "https://detail.1688.com/offer/100000000002.html",
+      "image": "@example/media/source-03.png"
+    }
+  ]
+}

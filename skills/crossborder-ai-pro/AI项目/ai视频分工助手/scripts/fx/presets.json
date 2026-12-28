@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "id": "high_density_pov",
+      "name": "高密 POV 成品预设",
+      "description": "1.10× 微提速，去结尾箭头，顶部保留两行钩子。可选用自己有权使用的背景音乐，人声优先。",
+      "speed": 1.1,
+      "arrow": false,
+      "hookFullLen": true,
+      "hookMode": "pov_2line_top",
+      "style": {
+        "font": "sans",
+        "size": "M",
+        "color": "white",
+        "stroke": "heavy",
+        "pos": "top",
+        "case": "asis"
+      },
+      "bgm": "",
+      "bgmDuck": true,
+      "bgmVolume": 0.2
+    }
+  ]
+}

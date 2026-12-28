@@ -1,0 +1,7 @@
+{
+  "action": "schedule",
+  "requestId": "job-29",
+  "template": true,
+  "note": "只读本人授权账号清单和已审核文件的摘要。仅限本机视频工作台。",
+  "operation": "inventory"
+}

@@ -1,0 +1,49 @@
+{
+  "action": "flash",
+  "requestId": "demo-04",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "operation": "plan",
+  "market": "us",
+  "shopId": "110",
+  "promotionId": "4200",
+  "title": "活动核价演示",
+  "rows": [
+    {
+      "productId": "201",
+      "skuId": "301",
+      "name": "白色",
+      "price": "12.90",
+      "floor": "10",
+      "cap": "12.50",
+      "lowest30": "11.90",
+      "regular": "14.90",
+      "evidence": "示例活动限价表",
+      "acceptCap": true
+    },
+    {
+      "productId": "202",
+      "skuId": "302",
+      "name": "绿色",
+      "price": "12.90",
+      "floor": "12",
+      "cap": "12.50",
+      "lowest30": "11.90",
+      "regular": "14.90",
+      "evidence": "示例活动限价表",
+      "acceptCap": true
+    },
+    {
+      "productId": "203",
+      "skuId": "303",
+      "name": "蓝色",
+      "price": "12.90",
+      "floor": "9",
+      "cap": "12.50",
+      "lowest30": "11.90",
+      "regular": "14.90",
+      "evidence": "示例活动限价表",
+      "acceptCap": false
+    }
+  ]
+}

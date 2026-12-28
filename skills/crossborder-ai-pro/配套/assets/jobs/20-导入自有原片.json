@@ -1,0 +1,17 @@
+{
+  "action": "media",
+  "requestId": "job-20",
+  "template": true,
+  "note": "只读自有 HTTPS 素材域名，填入原始 MP4 直链。需要原版权许可和音乐核对，不处理第三方平台水印。",
+  "items": [
+    {
+      "id": "source-1",
+      "authorized": false,
+      "musicCleared": false,
+      "evidence": "",
+      "url": "",
+      "sha256": ""
+    }
+  ],
+  "limitMB": 128
+}

@@ -1,0 +1,65 @@
+{
+  "action": "europe",
+  "requestId": "job-11",
+  "template": true,
+  "note": "按实际产品增减规格属性。先 plan，依次 inspect、fetch、transfer、claim。每个有写入的步骤都要重新核对。",
+  "operation": "plan",
+  "parent": "",
+  "minProfitEUR": "",
+  "sites": [
+    {
+      "market": "de",
+      "shopId": "",
+      "warehouseId": "",
+      "title": "",
+      "description": ""
+    },
+    {
+      "market": "fr",
+      "shopId": "",
+      "warehouseId": "",
+      "title": "",
+      "description": ""
+    },
+    {
+      "market": "it",
+      "shopId": "",
+      "warehouseId": "",
+      "title": "",
+      "description": ""
+    },
+    {
+      "market": "es",
+      "shopId": "",
+      "warehouseId": "",
+      "title": "",
+      "description": ""
+    }
+  ],
+  "variants": [
+    {
+      "sku": "",
+      "url": "",
+      "sourceSkuId": "",
+      "detailId": "",
+      "attributes": {
+        "Color": "",
+        "Size": ""
+      },
+      "stock": 0,
+      "allocation": {
+        "de": 0,
+        "fr": 0,
+        "it": 0,
+        "es": 0
+      },
+      "costEUR": "",
+      "priceEUR": "",
+      "weight": "",
+      "packageLength": "",
+      "packageWidth": "",
+      "packageHeight": "",
+      "evidence": ""
+    }
+  ]
+}

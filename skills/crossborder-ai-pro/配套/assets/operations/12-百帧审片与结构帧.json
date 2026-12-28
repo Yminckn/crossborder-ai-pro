@@ -1,0 +1,21 @@
+{
+  "action": "review",
+  "requestId": "demo-12",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "file": "@example/media/lamp.mp4",
+  "authorized": true,
+  "frames": 100,
+  "keySeconds": [
+    1,
+    6,
+    12
+  ],
+  "exclude": [
+    {
+      "start": 4.1,
+      "end": 4.6,
+      "reason": "演示剔除区间，未经实物审核"
+    }
+  ]
+}

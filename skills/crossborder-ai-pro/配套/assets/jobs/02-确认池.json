@@ -1,0 +1,8 @@
+{
+  "action": "monitor",
+  "requestId": "job-02",
+  "template": true,
+  "note": "先用 open watch 在选品观察台添加目标。从本次工作区读取已确认商品，不访问平台。",
+  "source": "confirmed",
+  "operation": "rank"
+}

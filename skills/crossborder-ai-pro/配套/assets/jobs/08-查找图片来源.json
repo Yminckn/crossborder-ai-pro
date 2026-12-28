@@ -1,0 +1,13 @@
+{
+  "action": "discover",
+  "requestId": "job-08",
+  "template": true,
+  "note": "只使用本人的公开商品图片链接。需自备 SerpApi 额度，核对码确认后才会发出请求。",
+  "kind": "image",
+  "imageUrls": [
+    ""
+  ],
+  "ownsImages": false,
+  "market": "us",
+  "limit": 20
+}

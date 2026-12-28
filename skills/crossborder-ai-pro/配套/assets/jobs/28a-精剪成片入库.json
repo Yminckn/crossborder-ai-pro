@@ -1,0 +1,17 @@
+{
+  "action": "intake",
+  "requestId": "job-28a",
+  "template": true,
+  "note": "复制精剪回执中的路径和文件摘要，用本人材料接入本机视频工作台。入库后在工作台逐条审片。",
+  "items": [
+    {
+      "video": "",
+      "sha256": "",
+      "scriptId": "",
+      "market": "us",
+      "product": "",
+      "authorized": false,
+      "musicCleared": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "action": "schedule",
+  "requestId": "job-30",
+  "template": true,
+  "note": "plan 仅在本地模拟。真实排期改成 publish，引用已审核成片和本人账号。Business 需删除 product。",
+  "operation": "plan",
+  "accounts": [
+    {
+      "id": "",
+      "creatorId": "",
+      "username": "",
+      "country": "US",
+      "channel": "shop",
+      "kind": "channel"
+    }
+  ],
+  "items": [
+    {
+      "videoId": "",
+      "scriptId": "",
+      "market": "us",
+      "title": "",
+      "sha256": "",
+      "channel": "shop",
+      "product": {
+        "productId": "",
+        "title": "",
+        "source": "SHOWCASE"
+      }
+    }
+  ],
+  "hours": [
+    9,
+    12,
+    15,
+    18,
+    21
+  ],
+  "minGapMin": 90,
+  "latestMinute": 1320
+}

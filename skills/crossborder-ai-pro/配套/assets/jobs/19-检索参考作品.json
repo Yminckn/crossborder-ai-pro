@@ -1,0 +1,11 @@
+{
+  "action": "discover",
+  "requestId": "job-19",
+  "template": true,
+  "note": "video 用本人 SerpApi 配额跨平台检索，youtube 用本人 YouTube Data API。查询仅取元数据。",
+  "kind": "video",
+  "market": "us",
+  "query": "",
+  "limit": 20,
+  "sinceHours": 0
+}

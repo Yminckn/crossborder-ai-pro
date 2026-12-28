@@ -1,0 +1,16 @@
+{
+  "action": "photos",
+  "requestId": "job-07",
+  "template": true,
+  "note": "选取一至四张有权使用的商品图片。候选目录可替换成含 url、title、image 的 CSV 文件路径。",
+  "images": [
+    ""
+  ],
+  "catalog": [
+    {
+      "url": "",
+      "title": "",
+      "image": ""
+    }
+  ]
+}

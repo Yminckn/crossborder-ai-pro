@@ -1,0 +1,48 @@
+{
+  "action": "generate",
+  "requestId": "demo-07",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "operation": "estimate",
+  "provider": "kanhai",
+  "model": "demo-model",
+  "budget": "100.00",
+  "unit": "积分",
+  "items": [
+    {
+      "id": "S1-aaaaaaaaaa",
+      "market": "us",
+      "seconds": 10,
+      "size": "720x1280",
+      "maxPrice": "12"
+    },
+    {
+      "id": "S2-bbbbbbbbbb",
+      "market": "de",
+      "seconds": 15,
+      "size": "720x1280",
+      "maxPrice": "18"
+    },
+    {
+      "id": "S3-cccccccccc",
+      "market": "fr",
+      "seconds": 30,
+      "size": "720x1280",
+      "maxPrice": "36"
+    },
+    {
+      "id": "S4-dddddddddd",
+      "market": "it",
+      "seconds": 15,
+      "size": "720x1280",
+      "maxPrice": "18"
+    },
+    {
+      "id": "S5-eeeeeeeeee",
+      "market": "es",
+      "seconds": 10,
+      "size": "720x1280",
+      "maxPrice": "12"
+    }
+  ]
+}

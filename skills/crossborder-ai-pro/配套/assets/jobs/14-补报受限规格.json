@@ -1,0 +1,27 @@
+{
+  "action": "flash",
+  "requestId": "job-14",
+  "template": true,
+  "note": "只处理受限规格，每个商品一次补一个，遇到明确的价格拒绝才按一分钱向下试。提前核准最低价和尝试次数。",
+  "operation": "supplement",
+  "rows": [
+    {
+      "productId": "",
+      "skuId": "",
+      "name": "",
+      "price": "",
+      "floor": "",
+      "cap": "",
+      "lowest30": "",
+      "regular": "",
+      "acceptCap": false,
+      "evidence": ""
+    }
+  ],
+  "maxAttempts": 2,
+  "acceptStepDown": false,
+  "market": "us",
+  "shopId": "",
+  "promotionId": "",
+  "title": ""
+}

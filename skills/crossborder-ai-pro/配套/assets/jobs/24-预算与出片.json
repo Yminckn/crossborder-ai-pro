@@ -1,0 +1,20 @@
+{
+  "action": "generate",
+  "requestId": "job-24",
+  "template": true,
+  "note": "estimate 只做本地上限估算。prepare 核对入库稿件和渠道报价。确认后才用 submit 下单，生成不会自动发布。",
+  "operation": "estimate",
+  "provider": "kanhai",
+  "model": "",
+  "budget": "0.00",
+  "unit": "积分",
+  "items": [
+    {
+      "id": "",
+      "market": "us",
+      "seconds": 15,
+      "size": "720x1280",
+      "maxPrice": ""
+    }
+  ]
+}

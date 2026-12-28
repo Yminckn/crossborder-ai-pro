@@ -1,0 +1,43 @@
+{
+  "action": "edit",
+  "requestId": "job-28",
+  "template": true,
+  "note": "底噪来源和修补区间均用剪后时间。配乐只读本人提供且有权使用的本地文件。",
+  "items": [
+    {
+      "id": "final-1",
+      "market": "us",
+      "file": "",
+      "authorized": false,
+      "music": "",
+      "musicRights": false,
+      "musicStart": 0,
+      "lufs": -13,
+      "roomToneRepairs": [
+        {
+          "start": 2,
+          "end": 2.6,
+          "roomStart": 0,
+          "roomEnd": 0.6
+        }
+      ],
+      "musicSections": [
+        {
+          "start": 0,
+          "end": 2,
+          "volume": 0.25
+        },
+        {
+          "start": 2,
+          "end": 5,
+          "volume": 0.1
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "volume": 0.2
+        }
+      ]
+    }
+  ]
+}

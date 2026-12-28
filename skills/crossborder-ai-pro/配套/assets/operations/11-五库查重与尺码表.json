@@ -1,0 +1,89 @@
+{
+  "action": "sourcing",
+  "requestId": "demo-11",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "query": {
+    "url": "https://detail.1688.com/offer/100000000010.html",
+    "title": "Canvas sneakers"
+  },
+  "inventory": [
+    {
+      "bucket": "在售",
+      "id": "M1",
+      "title": "Canvas shoes",
+      "url": "https://detail.1688.com/offer/100000000010.html"
+    },
+    {
+      "bucket": "下架",
+      "id": "M2",
+      "title": "Canvas shoes",
+      "url": "https://detail.1688.com/offer/100000000011.html"
+    },
+    {
+      "bucket": "草稿",
+      "id": "M3",
+      "title": "Running shoe",
+      "url": "https://detail.1688.com/offer/100000000012.html"
+    },
+    {
+      "bucket": "采集箱",
+      "id": "M4",
+      "title": "Running shoe",
+      "url": "https://detail.1688.com/offer/100000000013.html"
+    },
+    {
+      "bucket": "放弃库",
+      "id": "M5",
+      "title": "Running shoe",
+      "url": "https://detail.1688.com/offer/100000000014.html"
+    }
+  ],
+  "snapshots": [
+    {
+      "bucket": "在售",
+      "at": "2026-05-14T06:00:00Z",
+      "total": 1
+    },
+    {
+      "bucket": "下架",
+      "at": "2026-05-14T06:00:00Z",
+      "total": 1
+    },
+    {
+      "bucket": "草稿",
+      "at": "2026-05-14T06:00:00Z",
+      "total": 1
+    },
+    {
+      "bucket": "采集箱",
+      "at": "2026-05-14T06:00:00Z",
+      "total": 1
+    },
+    {
+      "bucket": "放弃库",
+      "at": "2026-05-14T06:00:00Z",
+      "total": 1
+    }
+  ],
+  "listing": {
+    "unbrandedConfirmed": true,
+    "product": "SAMPLE Canvas sneakers",
+    "facts": [
+      "White",
+      "Lace-up fastening"
+    ],
+    "removeTerms": [
+      "SAMPLE"
+    ],
+    "evidence": "模拟鞋款资料"
+  },
+  "sizes": [
+    {
+      "uk": "4",
+      "eu": "37",
+      "cm": "23.5",
+      "evidence": "虚构鞋款量尺结果，按实测填写，不提供通用换算"
+    }
+  ]
+}

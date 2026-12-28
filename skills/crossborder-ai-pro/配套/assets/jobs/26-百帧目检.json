@@ -1,0 +1,13 @@
+{
+  "action": "review",
+  "requestId": "job-26",
+  "template": true,
+  "note": "填写需要保留原图分辨率的关键时间点。需要剔除片段时填写 exclude，格式见示例。",
+  "file": "",
+  "authorized": false,
+  "frames": 100,
+  "keySeconds": [
+    1
+  ],
+  "exclude": []
+}

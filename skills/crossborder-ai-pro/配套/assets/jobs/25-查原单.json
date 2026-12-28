@@ -1,0 +1,7 @@
+{
+  "action": "generate",
+  "requestId": "job-25",
+  "template": true,
+  "note": "把任务编号替换为原批次编号，不会重新生成。",
+  "operation": "status"
+}

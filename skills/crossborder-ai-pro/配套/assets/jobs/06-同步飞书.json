@@ -1,0 +1,17 @@
+{
+  "action": "sheets",
+  "requestId": "job-06",
+  "template": true,
+  "note": "us 对应美国，eu 对应欧洲四国。首次同步前用 feishu create 新建表，把链接填到本机设置。带图时把 photos 改成 rows，勾选授权。",
+  "market": "us",
+  "title": "",
+  "items": [
+    {
+      "key": "",
+      "name": "",
+      "image": ""
+    }
+  ],
+  "photos": "",
+  "imageRights": false
+}

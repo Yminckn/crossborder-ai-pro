@@ -1,0 +1,25 @@
+{
+  "action": "flash",
+  "requestId": "job-13",
+  "template": true,
+  "note": "先核价 plan，再用 enroll 报名。支持把 rows 换为文件名。通过 check 回读。底价应含成本、费用和最低利润。",
+  "operation": "plan",
+  "rows": [
+    {
+      "productId": "",
+      "skuId": "",
+      "name": "",
+      "price": "",
+      "floor": "",
+      "cap": "",
+      "lowest30": "",
+      "regular": "",
+      "acceptCap": false,
+      "evidence": ""
+    }
+  ],
+  "market": "us",
+  "shopId": "",
+  "promotionId": "",
+  "title": ""
+}

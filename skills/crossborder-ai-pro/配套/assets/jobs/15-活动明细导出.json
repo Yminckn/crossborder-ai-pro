@@ -1,0 +1,11 @@
+{
+  "action": "flash",
+  "requestId": "job-15",
+  "template": true,
+  "note": "从已绑定店铺读取活动及规格价格。",
+  "operation": "export",
+  "market": "us",
+  "shopId": "",
+  "promotionId": "",
+  "title": ""
+}

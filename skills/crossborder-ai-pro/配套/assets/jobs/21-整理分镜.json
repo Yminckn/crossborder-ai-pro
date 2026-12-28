@@ -1,0 +1,39 @@
+{
+  "action": "research",
+  "requestId": "job-21",
+  "template": true,
+  "note": "按目标市场填写当地语商品事实，可增删 us、de、fr、it、es。参考清单可以为空。",
+  "product": "",
+  "evidence": "",
+  "asOf": "",
+  "minViews": 10000000,
+  "references": [
+    {
+      "url": "",
+      "creator": "",
+      "publishedAt": "",
+      "observedAt": "",
+      "views": null,
+      "scope": "待核实",
+      "evidence": ""
+    }
+  ],
+  "facts": {
+    "us": {
+      "product": "",
+      "scene": "",
+      "feature": "",
+      "issue": "",
+      "action": "",
+      "variant": "",
+      "proof": ""
+    }
+  },
+  "footage": [
+    {
+      "authorized": false,
+      "file": "",
+      "cues": []
+    }
+  ]
+}

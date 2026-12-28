@@ -1,0 +1,89 @@
+{
+  "action": "europe",
+  "requestId": "demo-03",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "operation": "plan",
+  "parent": "EU-PILLOW-45",
+  "minProfitEUR": "2.50",
+  "sites": [
+    {
+      "market": "de",
+      "shopId": "201",
+      "warehouseId": "601",
+      "title": "Kissenbezug 45 × 45 cm",
+      "description": "Zwei Farben zur Auswahl. Ohne Füllung."
+    },
+    {
+      "market": "fr",
+      "shopId": "202",
+      "warehouseId": "602",
+      "title": "Housse de coussin 45 × 45 cm",
+      "description": "Deux coloris au choix. Garnissage non inclus."
+    },
+    {
+      "market": "it",
+      "shopId": "203",
+      "warehouseId": "603",
+      "title": "Fodera per cuscino 45 × 45 cm",
+      "description": "Due colori disponibili. Imbottitura non inclusa."
+    },
+    {
+      "market": "es",
+      "shopId": "204",
+      "warehouseId": "604",
+      "title": "Funda de cojín de 45 × 45 cm",
+      "description": "Disponible en dos colores. Sin relleno."
+    }
+  ],
+  "variants": [
+    {
+      "sku": "EU-PILLOW-CREAM",
+      "url": "https://detail.1688.com/offer/100000000010.html",
+      "sourceSkuId": "3001",
+      "attributes": {
+        "Color": "Cream",
+        "Size": "45 x 45 cm"
+      },
+      "stock": 24,
+      "allocation": {
+        "de": 8,
+        "fr": 6,
+        "it": 5,
+        "es": 5
+      },
+      "costEUR": "5.00",
+      "priceEUR": "12.90",
+      "frPriceEUR": "13.50",
+      "evidence": "虚构抱枕套样例，实用时填写已核实的款式、成本及库存来源",
+      "weight": "170",
+      "packageLength": "23",
+      "packageWidth": "18",
+      "packageHeight": "3"
+    },
+    {
+      "sku": "EU-PILLOW-OLIVE",
+      "url": "https://detail.1688.com/offer/100000000011.html",
+      "sourceSkuId": "3002",
+      "attributes": {
+        "Color": "Olive",
+        "Size": "45 x 45 cm"
+      },
+      "stock": 24,
+      "allocation": {
+        "de": 8,
+        "fr": 6,
+        "it": 5,
+        "es": 5
+      },
+      "costEUR": "5.00",
+      "priceEUR": "12.90",
+      "frPriceEUR": "13.50",
+      "evidence": "虚构抱枕套样例，实用时填写已核实的款式、成本及库存来源",
+      "weight": "170",
+      "packageLength": "23",
+      "packageWidth": "18",
+      "packageHeight": "3"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "action": "stats",
+  "requestId": "demo-10",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "operation": "import",
+  "rows": [
+    {
+      "videoId": "LAMP-US-A",
+      "market": "us",
+      "username": "sample_usa2",
+      "scriptId": "M01-us",
+      "postId": "post0",
+      "remoteStatus": "SUCCESS",
+      "play": 120,
+      "fetchedAt": "2026-05-14T00:00:00Z"
+    },
+    {
+      "videoId": "LAMP-US-A",
+      "market": "us",
+      "username": "sample_usa2",
+      "scriptId": "M01-us",
+      "postId": "post0",
+      "remoteStatus": "SUCCESS",
+      "play": 460,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "videoId": "LAMP-US-B",
+      "market": "us",
+      "username": "sample_usa2",
+      "scriptId": "M01-us",
+      "postId": "post1",
+      "remoteStatus": "SUCCESS",
+      "play": 610,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "videoId": "LAMP-DE-A",
+      "market": "de",
+      "username": "sample_de",
+      "scriptId": "M01-de",
+      "postId": "post2",
+      "remoteStatus": "SUCCESS",
+      "play": 400,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "videoId": "LAMP-DE-B",
+      "market": "de",
+      "username": "sample_de",
+      "scriptId": "M01-de",
+      "postId": "post3",
+      "remoteStatus": "SUCCESS",
+      "play": 599,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "videoId": "LAMP-FR-A",
+      "market": "fr",
+      "username": "sample_fr",
+      "scriptId": "M01-fr",
+      "postId": "post4",
+      "remoteStatus": "SUCCESS",
+      "play": 600,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "videoId": "LAMP-FR-B",
+      "market": "fr",
+      "username": "sample_fr",
+      "scriptId": "M01-fr",
+      "postId": "post5",
+      "remoteStatus": "SUCCESS",
+      "play": 340,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "videoId": "LAMP-IT-A",
+      "market": "it",
+      "username": "sample_it",
+      "scriptId": "M01-it",
+      "postId": "post6",
+      "remoteStatus": "SUCCESS",
+      "play": 0,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "videoId": "LAMP-IT-B",
+      "market": "it",
+      "username": "sample_it",
+      "scriptId": "M01-it",
+      "postId": "post7",
+      "remoteStatus": "SUCCESS",
+      "play": 1900,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "videoId": "LAMP-ES-A",
+      "market": "es",
+      "username": "sample_es",
+      "scriptId": "M01-es",
+      "postId": "post8",
+      "remoteStatus": "SUCCESS",
+      "play": null,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "videoId": "LAMP-ES-B",
+      "market": "es",
+      "username": "sample_es",
+      "scriptId": "M01-es",
+      "postId": "post9",
+      "remoteStatus": "SCHEDULED",
+      "play": null,
+      "fetchedAt": "2026-05-14T06:00:00Z"
+    }
+  ]
+}

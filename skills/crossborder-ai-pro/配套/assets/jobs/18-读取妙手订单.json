@@ -1,0 +1,16 @@
+{
+  "action": "orders",
+  "requestId": "job-18",
+  "template": true,
+  "note": "首次用 save 建立本机基准，再用 compare 对比。核对后可用 advance 前移基准。此操作不会修改店铺订单。",
+  "source": "miaoshou",
+  "mode": "compare",
+  "stores": [
+    {
+      "shopId": "",
+      "market": "us"
+    }
+  ],
+  "baseline": "orders-main",
+  "orderOffset": ""
+}

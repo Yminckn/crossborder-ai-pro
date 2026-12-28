@@ -1,0 +1,118 @@
+{
+  "action": "research",
+  "requestId": "demo-06",
+  "example": true,
+  "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
+  "product": "折叠桌灯",
+  "evidence": "配套虚构桌灯图片，文案需用本人商品实物核对",
+  "asOf": "2026-05-14T06:00:00Z",
+  "minViews": 10000000,
+  "facts": {
+    "us": {
+      "product": "folding desk light",
+      "scene": "reading at a small desk",
+      "feature": "the folding hinge",
+      "issue": "too little space",
+      "action": "open the lamp",
+      "variant": "white",
+      "proof": "the hinge in profile"
+    },
+    "de": {
+      "product": "Tischlampen",
+      "scene": "der Arbeit am kleinen Tisch",
+      "feature": "das Gelenk",
+      "issue": "wenig Platz",
+      "action": "die Lampe aufklappen",
+      "variant": "Weiß",
+      "proof": "das Gelenk im Profil"
+    },
+    "fr": {
+      "product": "lampe pliable",
+      "scene": "lire sur un petit bureau",
+      "feature": "la charnière",
+      "issue": "le manque de place",
+      "action": "déplier la lampe",
+      "variant": "blanc",
+      "proof": "la charnière de profil"
+    },
+    "it": {
+      "product": "lampada pieghevole",
+      "scene": "leggere alla scrivania",
+      "feature": "la cerniera",
+      "issue": "poco spazio",
+      "action": "aprire la lampada",
+      "variant": "bianca",
+      "proof": "la cerniera di profilo"
+    },
+    "es": {
+      "product": "lámpara plegable",
+      "scene": "leer en un escritorio pequeño",
+      "feature": "la bisagra",
+      "issue": "poco espacio",
+      "action": "abrir la lámpara",
+      "variant": "blanca",
+      "proof": "la bisagra de perfil"
+    }
+  },
+  "references": [
+    {
+      "url": "https://www.tiktok.com/@demo/video/1100000000000000001",
+      "views": 9900000,
+      "scope": "同款",
+      "publishedAt": "2026-05-13T19:00:00Z",
+      "observedAt": "2026-05-14T00:00:00Z",
+      "evidence": "模拟对照，非真实播放量",
+      "creator": "demo"
+    },
+    {
+      "url": "https://www.tiktok.com/@demo/video/1100000000000000001",
+      "views": 10100000,
+      "scope": "同款",
+      "publishedAt": "2026-05-13T19:00:00Z",
+      "observedAt": "2026-05-14T06:00:00Z",
+      "evidence": "模拟对照，非真实播放量",
+      "creator": "demo"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DEMOabc0123",
+      "views": 880000,
+      "scope": "同类",
+      "observedAt": "2026-05-14T06:00:00Z"
+    },
+    {
+      "url": "https://www.tiktok.com/@demo/video/1100000000000000002",
+      "views": null,
+      "scope": "待核实",
+      "observedAt": "2026-05-14T06:00:00Z"
+    }
+  ],
+  "footage": [
+    {
+      "file": "@example/media/lamp.mp4",
+      "authorized": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3,
+          "action": "开场画面",
+          "purpose": "核对主体",
+          "speech": ""
+        },
+        {
+          "start": 3,
+          "end": 10,
+          "action": "使用场景",
+          "purpose": "核对动作",
+          "speech": ""
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "action": "收尾画面",
+          "purpose": "检查字幕",
+          "speech": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "action": "monitor",
+  "requestId": "job-05",
+  "template": true,
+  "note": "先核对来源编号。每轮只处理本次指定、已进入美区确认池的商品。后续检查每小时一次，保持窗口打开。上架需要已有履约凭据。",
+  "source": "confirmed",
+  "operation": "list",
+  "shopId": "",
+  "productIds": [
+    ""
+  ],
+  "watchHours": 1,
+  "minMarginUSD": ""
+}

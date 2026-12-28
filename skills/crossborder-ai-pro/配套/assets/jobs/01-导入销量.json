@@ -1,0 +1,21 @@
+{
+  "action": "monitor",
+  "requestId": "job-01",
+  "template": true,
+  "note": "填写带时区的截止时间，销量文件可用 CSV 或 Excel。每个商品至少两条有效的观测。",
+  "operation": "rank",
+  "observations": "销量快照.csv",
+  "asOf": "",
+  "threshold": 15,
+  "minMarginUSD": "0",
+  "prices": [
+    {
+      "sku": "",
+      "peerUSD": "",
+      "peerShippingUSD": "",
+      "shippingUSD": "",
+      "costUSD": "",
+      "feeUSD": ""
+    }
+  ]
+}

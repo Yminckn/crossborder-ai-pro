@@ -1,0 +1,40 @@
+{
+  "action": "handoff",
+  "requestId": "job-21a",
+  "template": true,
+  "note": "选择本人完整商品 JSON 文件和全部补充原图。商品信息来自妙手时留空 sourceJson，使用联网预检。",
+  "productId": "",
+  "sourceJson": "",
+  "images": [
+    ""
+  ],
+  "platform": "TikTok Shop",
+  "imageRights": false,
+  "targets": [
+    {
+      "market": "us",
+      "seconds": 15,
+      "requirements": ""
+    },
+    {
+      "market": "de",
+      "seconds": 15,
+      "requirements": ""
+    },
+    {
+      "market": "fr",
+      "seconds": 15,
+      "requirements": ""
+    },
+    {
+      "market": "it",
+      "seconds": 15,
+      "requirements": ""
+    },
+    {
+      "market": "es",
+      "seconds": 15,
+      "requirements": ""
+    }
+  ]
+}

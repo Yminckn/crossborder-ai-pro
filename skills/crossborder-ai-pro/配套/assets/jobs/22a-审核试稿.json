@@ -1,0 +1,9 @@
+{
+  "action": "accept_trial",
+  "requestId": "job-22a",
+  "template": true,
+  "note": "请先打开试写结果，确认定稿和实际模型后再填写本人审核意见。",
+  "trialRequest": "",
+  "reason": "",
+  "reviewed": false
+}

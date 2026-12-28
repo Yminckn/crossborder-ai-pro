@@ -1,0 +1,10 @@
+{
+  "action": "schedule",
+  "requestId": "job-31",
+  "template": true,
+  "note": "选择发布后生成的发布核对单.json。可按需勾选公开页面读取，遇登录或没有明确商品链接会标为待核实。",
+  "operation": "check",
+  "receipts": "",
+  "verifyPublic": false,
+  "waitMinutes": 0
+}
