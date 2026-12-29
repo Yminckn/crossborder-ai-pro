@@ -2,7 +2,7 @@
 
 **用视频工作台做内容，用妙手工作台接店铺，其他工作在本机对话里完成。** 支持 TikTok Shop 选品、1688 查单、飞书利润表、视频批量制作和多账号排期。公开包从空白账号开始。
 
-[**下载 Windows 完整包**](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.1/crossborder-ai-pro-2.1.1-windows.zip)　[使用说明](skills/crossborder-ai-pro/使用说明.md)　[查看功能和文件](文件说明.md)　[问题反馈](https://github.com/Yminckn/crossborder-ai-pro/issues)
+[**下载 Windows 完整包**](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/crossborder-ai-pro-2.1.2-windows.zip)　[使用说明](skills/crossborder-ai-pro/使用说明.md)　[查看功能和文件](文件说明.md)　[问题反馈](https://github.com/Yminckn/crossborder-ai-pro/issues)
 
 ## 一句话下载
 
@@ -61,13 +61,30 @@ gh release download -R Yminckn/crossborder-ai-pro -p "*-windows.zip" -p SHA256SU
 
 | 文件 | 用途 |
 | --- | --- |
-| [Windows 完整包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.1/crossborder-ai-pro-2.1.1-windows.zip) | 推荐新用户，内含 Python、Node.js、Bun、FFmpeg 和基础库 |
-| [Skill 源码包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.1/crossborder-ai-pro-2.1.1.skill) | 供兼容客户端或开发者使用，含原工作台源码和任务模板，需补齐运行环境 |
-| [飞书模板](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.1/crossborder-ai-pro-2.1.1-feishu.xlsx) | 可独立导入。欧盟第 2 行有一个虚构抱枕示例 |
-| [校验值](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.1/SHA256SUMS.txt) | 验证以上三个文件 |
+| [Windows 完整包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/crossborder-ai-pro-2.1.2-windows.zip) | 推荐新用户，内含 Python、Node.js、Bun、FFmpeg 和基础库 |
+| [Skill 源码包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/crossborder-ai-pro-2.1.2.skill) | 供兼容客户端或开发者使用，含原工作台源码和任务模板，需补齐运行环境 |
+| [飞书模板](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/crossborder-ai-pro-2.1.2-feishu.xlsx) | 可独立导入。欧盟第 2 行有一个虚构抱枕示例 |
+| [校验值](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/SHA256SUMS.txt) | 验证以上三个文件 |
 | [之前的版本](https://github.com/Yminckn/crossborder-ai-pro/releases) | 查阅版本记录或单独下载旧版 |
 
 从绿色 Code 按钮下载的是源码。请先阅读 [运行环境和账号](skills/crossborder-ai-pro/使用说明.md)。如需开发或复验，请查看 [离线测试说明](skills/crossborder-ai-pro/tests/README.md)。
+
+## 可选服务
+
+<details>
+<summary>查看视频生成、文本模型和发布服务的邀请链接</summary>
+
+本项目免费使用。以下邀请链接仅作个人非商业分享，已有渠道可以继续使用自己的，无需注册这些服务。第三方服务可能收费，请先查看对应平台的价格和条款。
+
+| 用途 | 邀请链接 |
+| --- | --- |
+| 视频生成 | [看海](https://yioapp.top/?ref=KH32132FB988) |
+| 文本模型 API | [OOAPI](https://api.ooapi.cc/register?aff=ZM7X4XS6BX78) |
+| 多账号发布 | [灵途](https://app.ailingtu.com/i/JJNf4hNS) |
+
+密钥只填在自己电脑的工作台设置里。请勿把密钥发给他人或贴到公开问题中。
+
+</details>
 
 ## 反馈问题
 
