@@ -4,9 +4,30 @@
 
 [**下载 Windows 完整包**](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.1/crossborder-ai-pro-2.1.1-windows.zip)　[使用说明](skills/crossborder-ai-pro/使用说明.md)　[查看功能和文件](文件说明.md)　[问题反馈](https://github.com/Yminckn/crossborder-ai-pro/issues)
 
+## 一句话下载
+
+把下面这句话复制给能联网、能操作本机文件的 Codex 或其他 AI 助手（Windows 10/11 x64）。
+
+```text
+请从 https://github.com/Yminckn/crossborder-ai-pro/releases/latest
+下载跨境 AI 总控的 Windows 完整包，用同版 SHA256SUMS.txt 校验，
+通过后解压到新文件夹，告诉我「启动工作台.cmd」的完整路径，先别运行。
+```
+
+<details>
+<summary>已安装 GitHub CLI？也可以用一行命令下载</summary>
+
+登录 `gh` 后，在空文件夹里打开终端，运行下面这行命令。它只下载最新版 Windows 完整包和校验文件。
+
+```shell
+gh release download -R Yminckn/crossborder-ai-pro -p "*-windows.zip" -p SHA256SUMS.txt
+```
+
+</details>
+
 ## 第一次使用
 
-1. 在 Windows 10/11 x64 上，把完整包解压到可写的新目录。保留旧版目录。双击 **启动工作台.cmd**，浏览器会打开视频工作台和妙手工作台两个页面。
+1. 如果拿到的是 ZIP 文件，先解压到新的可写目录，保留旧版目录。已解压的用户可直接双击 **启动工作台.cmd**，浏览器会打开视频工作台和妙手工作台。
 2. 在能操作本地文件、执行命令的 Codex 或兼容助手中打开解压目录。可以直接说 **“检查当前环境，跑一遍离线示例。不要联网或操作店铺。”** 本机将生成 12 份示例结果。普通网页聊天无法直接访问你的硬盘。
 3. 按需在本机填写自己的账号和密钥。在视频工作台的「设置」里配置需要的服务，在妙手页面填写 AppKey 和 AppSecret。先查看自己的店铺，再决定是否授权写入。
 
