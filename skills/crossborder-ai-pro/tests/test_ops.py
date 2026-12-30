@@ -109,13 +109,23 @@ class Supply(Scratch):
                     'soldExact':n,'observedAt':f'2026-04-15T{t}:00:00Z'}
         end='2026-04-15T16:00:00Z'
         def rank(*rows):return shops.rank(rows,end)
-        self.assertFalse(rank(entry(10,1),entry(16,16))[0]['eligible'])
-        self.assertTrue(rank(entry(10,1),entry(16,17))[0]['eligible'])
+        self.assertFalse(rank(entry(10,1),entry(16,11))[0]['eligible'])
+        self.assertTrue(rank(entry(10,1),entry(16,12))[0]['eligible'])
+        self.assertFalse(shops.rank([entry(10,1),entry(16,12)],end,threshold=18)[0]['eligible'])
         for rows in ([entry('09',1),entry(16,17)],[entry(10,1),entry(16,'100+')],
-                    [entry(10,10),entry(11,60),entry(12,1),entry(13,14)]):
+                    [entry(10,10),entry(11,60),entry(12,1),entry(13,11)]):
             self.assertFalse(rank(*rows)[0]['eligible'])
         self.assertEqual(len(rank(entry(10,1),entry(11,25,'us'))),2)
         with self.assertRaises(ValueError):rank(entry(10,1),entry(10,2))
+    def test_monitor_defaults_and_examples(self):
+        job=sample(1)
+        self.assertEqual(job.pop('threshold'),10)
+        self.assertEqual(load(SKILL/'assets/jobs/01-导入销量.json')['threshold'],10)
+        output=shops.monitor(self.ctx(job))
+        states={r['increment']:r['eligible'] for r in output['observations']}
+        self.assertIs(states[10],False)
+        self.assertIs(states[11],True)
+        self.assertEqual(output['qualified'],2)
     def test_confirmation_exclusion(self):
         pid='1000000000000000001'
         data={'confirmations':[{'groupId':'g','productId':pid,'market':'es','confirmedAt':'2026-04-14T10:00:00Z'}]}

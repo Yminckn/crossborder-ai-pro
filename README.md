@@ -2,7 +2,7 @@
 
 **用视频工作台做内容，用妙手工作台接店铺，其他工作在本机对话里完成。** 支持 TikTok Shop 选品、1688 查单、飞书利润表、视频批量制作和多账号排期。公开包从空白账号开始。
 
-[**下载 Windows 完整包**](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/crossborder-ai-pro-2.1.2-windows.zip)　[使用说明](skills/crossborder-ai-pro/使用说明.md)　[查看功能和文件](文件说明.md)　[问题反馈](https://github.com/Yminckn/crossborder-ai-pro/issues)
+[**下载 Windows 完整包**](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.3/crossborder-ai-pro-2.1.3-windows.zip)　[使用说明](skills/crossborder-ai-pro/使用说明.md)　[查看功能和文件](文件说明.md)　[问题反馈](https://github.com/Yminckn/crossborder-ai-pro/issues)
 
 ## 一句话下载
 
@@ -35,6 +35,17 @@ gh release download -R Yminckn/crossborder-ai-pro -p "*-windows.zip" -p SHA256SU
 
 ![视频工作台的脚本与素材页](界面/视频工作台.png)
 
+## 选品和视频规则
+
+| 功能 | 默认规则 |
+| --- | --- |
+| 自动选品 | 近 6 小时销量增长超过 10 件，自动加入已确认新品。增长 10 件不触发，11 件触发。 |
+| 监控策略 | 普通商品每 30 分钟复查，已确认新品每 10 分钟复查。 |
+| 爆款钩子库 | 内置 20 个大类、86 个子类，可在视频工作台选择。 |
+| AI 视频提示词 | 内置完整的脚本生成规则。生成脚本时使用你配置的文本模型。 |
+
+上述频率在开启采集后生效。普通商品连续 10 天没有销量增长时改为每天复查，恢复增长后回到每 30 分钟。已保存的自定义门槛和手工排除项继续生效。
+
 ## 可以直接在对话里说
 
 | 你想做什么 | 试着这样说 |
@@ -61,10 +72,10 @@ gh release download -R Yminckn/crossborder-ai-pro -p "*-windows.zip" -p SHA256SU
 
 | 文件 | 用途 |
 | --- | --- |
-| [Windows 完整包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/crossborder-ai-pro-2.1.2-windows.zip) | 推荐新用户，内含 Python、Node.js、Bun、FFmpeg 和基础库 |
-| [Skill 源码包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/crossborder-ai-pro-2.1.2.skill) | 供兼容客户端或开发者使用，含原工作台源码和任务模板，需补齐运行环境 |
-| [飞书模板](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/crossborder-ai-pro-2.1.2-feishu.xlsx) | 可独立导入。欧盟第 2 行有一个虚构抱枕示例 |
-| [校验值](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.2/SHA256SUMS.txt) | 验证以上三个文件 |
+| [Windows 完整包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.3/crossborder-ai-pro-2.1.3-windows.zip) | 推荐新用户，内含 Python、Node.js、Bun、FFmpeg 和基础库 |
+| [Skill 源码包](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.3/crossborder-ai-pro-2.1.3.skill) | 供兼容客户端或开发者使用，含原工作台源码和任务模板，需补齐运行环境 |
+| [飞书模板](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.3/crossborder-ai-pro-2.1.3-feishu.xlsx) | 可独立导入。欧盟第 2 行有一个虚构抱枕示例 |
+| [校验值](https://github.com/Yminckn/crossborder-ai-pro/releases/download/v2.1.3/SHA256SUMS.txt) | 验证以上三个文件 |
 | [之前的版本](https://github.com/Yminckn/crossborder-ai-pro/releases) | 查阅版本记录或单独下载旧版 |
 
 从绿色 Code 按钮下载的是源码。请先阅读 [运行环境和账号](skills/crossborder-ai-pro/使用说明.md)。如需开发或复验，请查看 [离线测试说明](skills/crossborder-ai-pro/tests/README.md)。

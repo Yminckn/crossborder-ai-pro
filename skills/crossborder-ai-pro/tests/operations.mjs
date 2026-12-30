@@ -82,6 +82,39 @@ try{
  const {handlePublisher}=await src(pub,'publisher.ts');
  const ctx={root:pub,outputDir:path.join(pub,'output')};
  for(const name of ['output','meta','pub'])await mkdir(path.join(pub,name),{recursive:true});
+ // Use the same catalogue as the workbench and inspect every request before model transport.
+ const promptURL=new URL('http://127.0.0.1:28787/api/pub/video-prompts');
+ const catalogue=await handlePublisher(new Request(promptURL),promptURL,ctx);
+ assert.equal(catalogue.status,200);
+ const {hooklib}=await catalogue.json();
+ assert.equal(hooklib.length,20);
+ assert.equal(new Set(hooklib.map(c=>c.key)).size,20);
+ const labels=hooklib.flatMap(c=>c.subs.map(sub=>c.name+' / '+sub));
+ assert.equal(labels.length,86);
+ assert.equal(new Set(labels).size,86);
+ const {genVideoPrompt,hookLibRule}=await src(pub,'promptgen.ts');
+ const noNetwork=globalThis.fetch;
+ const cfg={base_url:'https://model.example.org',api_key:'test',model:'offline'};
+ let sent=0;
+ try{
+   for(const label of labels){
+     globalThis.fetch=async(url,options)=>{
+       assert.equal(url,cfg.base_url+'/v1/messages');
+       const body=JSON.parse(options.body);
+       const rule=hookLibRule(label);
+       assert.ok(rule.includes(label));
+       assert.ok(body.messages[0].content.at(-1).text.includes(rule));
+       assert.ok(body.system.includes('===PROMPT==='));
+       sent++;
+       return reply({content:[{type:'text',text:'===PROMPT===\nOffline sample\n===NOTES===\nFixture'}]});
+     };
+     const result=await genVideoPrompt(cfg,{title:'Cushion',desc:'',hook:'auto',seconds:15,
+       lang:'English',images:[],variant:1,total:1,hooklib:label});
+     assert.equal(result.prompt,'Offline sample');
+   }
+ }finally{globalThis.fetch=noNetwork}
+ assert.equal(sent,86);
+ console.log('PASS workbench 20 categories, all 86 hooks in model requests (mock responses only)');
  const accounts=site.map((m,i)=>account(i,m,i===3?'business':'official'));
  const clips=await readFile(path.join(skill,'assets','operations','media','lamp.mp4'));
  const items=site.map((m,i)=>({...item(i,m),channel:accounts[i].channel,product:i===3?null:{...product,source:i%2?'SHOWCASE':'SHOP'},

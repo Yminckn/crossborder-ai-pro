@@ -95,7 +95,9 @@ def link_id(value):
     need(u.hostname=='shop.tiktok.com' and m,'请提供五站之一的 TikTok Shop 商品详情链接')
     return m.group(1),m.group(2)
 
-def rank(rows,at,threshold=15):
+DEFAULT_SALES_THRESHOLD = 10
+
+def rank(rows,at,threshold=DEFAULT_SALES_THRESHOLD):
     by={}
     endtime=stamp(at)
     for r in rows:
@@ -170,7 +172,7 @@ def monitor(ctx):
         pro.check_workspace()
         ranked=confirmed_pool()
     else:
-        ranked=rank(ctx.rows('observations'),j.get('asOf') or now(),integer(j.get('threshold',15),'阈值'))
+        ranked=rank(ctx.rows('observations'),j.get('asOf') or now(),integer(j.get('threshold',DEFAULT_SALES_THRESHOLD),'阈值'))
     prices=[]
     for r in j.get('prices',[]):
         net=amount(r['peerUSD'])+amount(r['peerShippingUSD'])-amount(r['shippingUSD'])-amount('0.50')

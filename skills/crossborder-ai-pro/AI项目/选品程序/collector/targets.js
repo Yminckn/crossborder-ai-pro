@@ -36,7 +36,7 @@ function loadAutoConfirmationPolicy() {
   const stored = readJson("targets.json", {}).autoConfirmationPolicy || {};
   if (stored.excluded != null && !Array.isArray(stored.excluded)) throw new Error("自动确认排除列表格式错误");
   return {
-    enabled: true, windowMs: 6 * 60 * 60 * 1000, threshold: 15, comparison: ">",
+    enabled: true, windowMs: 6 * 60 * 60 * 1000, threshold: 10, comparison: ">",
     ...stored, excluded: [...new Set(stored.excluded || [])]
   };
 }

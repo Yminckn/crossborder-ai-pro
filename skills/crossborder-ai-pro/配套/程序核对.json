@@ -88,11 +88,11 @@
   "选品程序/collector/schedule.js": "1662a2540883a2bed2fa4fa33dfdb80d29f65df859a07a2c7351005176eddfba",
   "选品程序/collector/scrape.js": "d46cc7645c643789cd246bdbbe9355134f6aedb9ed3ec8c838e40551290e7682",
   "选品程序/collector/store.js": "72a3a06d65198885fbe8215d844ca0f84fc8b7d7e585eb18bb0097c334ca8216",
-  "选品程序/collector/targets.js": "1e4f755b81971bb940e93edac98083ebeddcc290cbb94f87b7673edf7b76b1ad",
+  "选品程序/collector/targets.js": "a8d684673d4e571d53de63f56e35fb37392fb06273f9749ad64b71479dca680b",
   "选品程序/dashboard.css": "5df04ce8c8c0ad265715f4a49d945d4ac25d91e584900af34422121258504bac",
   "选品程序/dashboard.js": "4ce9116db1a71438842f48e929cb41b394fc922eda4d3c5ce54f5165000b1155",
   "选品程序/data/shop-samples.js": "43fa54801d97ff4affb7f33c49dcd43d0a07a980a3aaf34c22e0f89a1d08b308",
-  "选品程序/index.html": "0f4c71191b2743ea53db8c8d01c895e747ec7a84ed9776ef2988a33eeb4efeab",
+  "选品程序/index.html": "3a903af0c35edafc7a4b14399382bec8589e147e6ffdc02d0a1b0cdf5d4791f8",
   "选品程序/records.js": "0b95dfdc68325e4bec708a277789ae2aa2bf97a933f258083da99ad8fa36ac57",
   "选品程序/sales-metrics.js": "0859cb1cd68c786eb0f351bd327d8b15159aaeb730788b540dd3aefcd228e9c5",
   "选品程序/shops.js": "7ddfd20ac36c1642f317b52263067522e31efc0a52d8eb25854cdb2a131f1a39"

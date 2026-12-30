@@ -6,7 +6,7 @@
   "operation": "rank",
   "observations": "销量快照.csv",
   "asOf": "",
-  "threshold": 15,
+  "threshold": 10,
   "minMarginUSD": "0",
   "prices": [
     {

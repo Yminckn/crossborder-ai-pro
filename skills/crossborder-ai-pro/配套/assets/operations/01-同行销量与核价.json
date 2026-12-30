@@ -5,7 +5,7 @@
   "note": "本地演示，商品、账号、价格、订单和播放数据为虚构示例。禁止提交到真实平台。",
   "operation": "rank",
   "asOf": "2026-05-14T06:00:00Z",
-  "threshold": 15,
+  "threshold": 10,
   "observations": [
     {
       "url": "https://shop.tiktok.com/us/pdp/1100000000000000001",
@@ -15,7 +15,7 @@
     {
       "url": "https://shop.tiktok.com/us/pdp/1100000000000000001",
       "observedAt": "2026-05-14T06:00:00Z",
-      "soldExact": 116
+      "soldExact": 111
     },
     {
       "url": "https://shop.tiktok.com/de/pdp/1100000000000000002",
@@ -24,18 +24,18 @@
     },
     {
       "url": "https://shop.tiktok.com/de/pdp/1100000000000000002",
-      "observedAt": "2026-05-14T06:00:00Z",
-      "soldExact": 115
-    },
-    {
-      "url": "https://shop.tiktok.com/fr/pdp/1100000000000000003",
-      "observedAt": "2026-05-14T00:00:00Z",
-      "soldExact": 100
-    },
-    {
-      "url": "https://shop.tiktok.com/fr/pdp/1100000000000000003",
       "observedAt": "2026-05-14T06:00:00Z",
       "soldExact": 110
+    },
+    {
+      "url": "https://shop.tiktok.com/fr/pdp/1100000000000000003",
+      "observedAt": "2026-05-14T00:00:00Z",
+      "soldExact": 100
+    },
+    {
+      "url": "https://shop.tiktok.com/fr/pdp/1100000000000000003",
+      "observedAt": "2026-05-14T06:00:00Z",
+      "soldExact": 109
     },
     {
       "url": "https://shop.tiktok.com/it/pdp/1100000000000000004",
